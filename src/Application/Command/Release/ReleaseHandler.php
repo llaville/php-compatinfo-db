@@ -140,28 +140,36 @@ final class ReleaseHandler implements CommandHandlerInterface
             $document = $this->jsonFileHandler->parse($filename);
 
             $result = JsonRecast::traverse($document, new class ($names, $entry) extends NodeJsonVisitorAbstract {
-                public function __construct(private array $names, private string $entry)
+                /**
+                 * @param string[] $names
+                 */
+                public function __construct(private readonly array $names, private readonly string $entry)
                 {
                 }
 
-                public function enterNode(NodeJson $node, NodeJsonPath $path): ?NodeJson
+                public function enterNode(NodeJson $nodeJson, NodeJsonPath $nodeJsonPath): ?NodeJson
                 {
                     if (
-                        $node instanceof ObjectNode
-                        && $node->has('name')
-                        && in_array($node->get('name')->value->value, array_keys($this->names))
+                        $nodeJson instanceof ObjectNode
+                        && $nodeJson->has('name')
                     ) {
-                        $keyName = $node->get('name')->value->value;
-                        $keyValue = $node->get($this->entry)->value->value;
+                        /** @var StringNode $keyName */
+                        $keyName = $nodeJson->get('name')->value;
+                        if (!in_array($keyName->value, array_keys($this->names))) {
+                            return null;
+                        }
 
-                        if ($keyValue === $this->names[$keyName]) {
+                        /** @var StringNode $keyValue */
+                        $keyValue = $nodeJson->get($this->entry)->value;
+
+                        if ($keyValue->value === $this->names[$keyName->value]) {
                             // no changes detected
                             return null;
                         }
 
-                        $node->set($this->entry, new StringNode($this->names[$keyName]));
+                        $nodeJson->set($this->entry, new StringNode($this->names[$keyName->value]));
 
-                        return $node;
+                        return $nodeJson;
                     }
 
                     return null;
