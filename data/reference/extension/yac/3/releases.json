@@ -16,5 +16,11 @@
         "rel_date": "2026-10-29",
         "rel_state": "stable",
         "php_min": "7.0.0"
+    },
+    {
+        "rel_version": "3.0.3",
+        "rel_date": "2026-11-30",
+        "rel_state": "stable",
+        "php_min": "7.0.0"
     }
 ]
