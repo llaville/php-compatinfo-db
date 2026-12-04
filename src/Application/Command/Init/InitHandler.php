@@ -18,7 +18,9 @@ use Bartlett\CompatInfoDb\Presentation\Console\StyleInterface;
 
 use Boundwize\JsonRecast\Node\ArrayItemNode;
 use Boundwize\JsonRecast\Node\ArrayNode;
+use Boundwize\JsonRecast\Node\BooleanNode;
 use Boundwize\JsonRecast\Node\ObjectNode;
+use Boundwize\JsonRecast\Node\StringNode;
 
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\ORM\EntityManagerInterface;
@@ -156,8 +158,13 @@ final class InitHandler implements CommandHandlerInterface
             /** @var ObjectNode $node */
             $node = $document->value;
 
-            $refType = $node->get('type')->value->value;
-            $refDeprecated = $node->get('deprecated') ? $node->get('deprecated')->value->value : false;
+            /** @var StringNode $refType */
+            $refType = $node->get('type')->value;
+
+            $refDeprecated = $node->get('deprecated')->value ?? false;
+            if ($refDeprecated instanceof BooleanNode) {
+                $refDeprecated = $refDeprecated->value;
+            }
 
             $releases = $this->useCoreReleases($refName);
             $fileReleases = count($releases) === 0 ? [] : array_map(static function ($release) use ($refDir) {
@@ -168,7 +175,7 @@ final class InitHandler implements CommandHandlerInterface
                 array_push($files, ...$fileReleases);
             }
 
-            $collection->add($this->buildExtension($refName, $refType, $refDeprecated, $files, $io));
+            $collection->add($this->buildExtension($refName, $refType->value, $refDeprecated, $files, $io));
 
             if ($withProgressBar) {
                 $progress->advance();
@@ -271,6 +278,7 @@ final class InitHandler implements CommandHandlerInterface
     /**
      * Builds an extension with all its components.
      *
+     * @param string[] $files
      * @return array<string, mixed>
      */
     private function buildExtension(string $refName, string $refType, bool $refDeprecated, array $files, StyleInterface $io): array
@@ -301,11 +309,24 @@ final class InitHandler implements CommandHandlerInterface
                     /** @var ArrayItemNode $itemNode */
                     /** @var ObjectNode $nodeValue */
                     $nodeValue = $itemNode->value;
+
+                    /** @var StringNode|null $relVersionValue */
+                    $relVersionValue = $nodeValue->get('rel_version')?->value;
+
+                    /** @var StringNode|null $relDateValue */
+                    $relDateValue = $nodeValue->get('rel_date')?->value;
+
+                    /** @var StringNode|null $relStateValue */
+                    $relStateValue = $nodeValue->get('rel_state')?->value;
+
+                    /** @var StringNode|null $phpMinValue */
+                    $phpMinValue = $nodeValue->get('php_min')?->value;
+
                     $data[$component][] = [
-                        'rel_version' => $nodeValue->get('rel_version')->value->value,
-                        'rel_date' => $nodeValue->get('rel_date')->value->value,
-                        'rel_state' => $nodeValue->get('rel_state')->value->value,
-                        'php_min' => $nodeValue->get('php_min')->value->value,
+                        'rel_version' => $relVersionValue->value,
+                        'rel_date' => $relDateValue->value,
+                        'rel_state' => $relStateValue->value,
+                        'php_min' => $phpMinValue->value,
                     ];
                 }
             }
@@ -318,40 +339,55 @@ final class InitHandler implements CommandHandlerInterface
                     /** @var ObjectNode $nodeValue */
                     $nodeValue = $itemNode->value;
 
+                    /** @var StringNode|null $nameValue */
+                    $nameValue = $nodeValue->get('name')?->value;
+
+                    /** @var StringNode|null $extMinValue */
+                    $extMinValue = $nodeValue->get('ext_min')?->value;
+
+                    /** @var StringNode|null $phpMinValue */
+                    $phpMinValue = $nodeValue->get('php_min')?->value;
+
                     $settings = [
-                        'name' => $nodeValue->get('name')->value->value,
-                        'ext_min' => $nodeValue->get('ext_min')->value->value,
-                        'php_min' => $nodeValue->get('php_min')->value->value,
+                        'name' => $nameValue->value ?? '',
+                        'ext_min' => $extMinValue->value ?? '',
+                        'php_min' => $phpMinValue->value ?? '',
                     ];
 
-                    $extMax = $nodeValue->get('ext_max');
-                    if ($extMax) {
-                        $settings['ext_max'] = $extMax->value->value;
+                    /** @var StringNode|null $extMaxValue */
+                    $extMaxValue = $nodeValue->get('ext_max')?->value;
+                    if ($extMaxValue) {
+                        $settings['ext_max'] = $extMaxValue->value;
                     }
 
-                    $phpMax = $nodeValue->get('php_max');
-                    if ($phpMax) {
-                        $settings['php_max'] = $phpMax->value->value;
+                    /** @var StringNode|null $phpMaxValue */
+                    $phpMaxValue = $nodeValue->get('php_max')?->value;
+                    if ($phpMaxValue) {
+                        $settings['php_max'] = $phpMaxValue->value;
                     }
 
-                    $polyfill = $nodeValue->get('polyfill');
-                    if ($polyfill) {
-                        $settings['polyfill'] = $polyfill->value->value;
+                    /** @var StringNode|null $polyfillValue */
+                    $polyfillValue = $nodeValue->get('polyfill')?->value;
+                    if ($polyfillValue) {
+                        $settings['polyfill'] = $polyfillValue->value;
                     }
 
-                    $className = $nodeValue->get('class_name');
-                    if ($className) {
-                        $settings['class_name'] = $className->value->value;
+                    /** @var StringNode|null $classNameValue */
+                    $classNameValue = $nodeValue->get('class_name')?->value;
+                    if ($classNameValue) {
+                        $settings['class_name'] = $classNameValue->value;
                     }
 
-                    $staticCall = $nodeValue->get('static');
-                    if ($staticCall) {
-                        $settings['static'] = $staticCall->value->value;
+                    /** @var BooleanNode|null $staticCallValue */
+                    $staticCallValue = $nodeValue->get('static')?->value;
+                    if ($staticCallValue) {
+                        $settings['static'] = $staticCallValue->value;
                     }
 
-                    $dependencies = $nodeValue->get('dependencies');
+                    /** @var ArrayNode|null $dependencies */
+                    $dependencies = $nodeValue->get('dependencies')?->value;
                     if ($dependencies) {
-                        $settings['dependencies'] = $this->getDependencies($dependencies->value);
+                        $settings['dependencies'] = $this->getDependencies($dependencies);
                     }
 
                     $data[$component][] = $settings;
@@ -362,22 +398,34 @@ final class InitHandler implements CommandHandlerInterface
         return $data;
     }
 
+    /**
+     * @return list<array<string, string>>
+     */
     private function getDependencies(ArrayNode $dependencies): array
     {
         $deps = [];
 
         foreach ($dependencies->items as $dependency) {
             if ($dependency->value instanceof ObjectNode) {
-                $deps[] = [
-                    'name' => $dependency->value->get('name')->value->value,
-                    'constraint' => $dependency->value->get('constraint')->value->value,
-                ];
+                $depObj = $dependency->value;
+
+                $attributes = [];
+
+                foreach (['name', 'constraint'] as $keyName) {
+                    /** @var StringNode $keyValue */
+                    $keyValue = $depObj->get($keyName)?->value;
+                    $attributes[$keyName] = $keyValue->value;
+                }
+                $deps[] = $attributes;
             }
         }
 
         return $deps;
     }
 
+    /**
+     * @return array<string, string[]>
+     */
     private function useCoreReleases(string $refName): array
     {
         $releases = match ($refName) {
