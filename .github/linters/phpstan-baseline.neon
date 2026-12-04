@@ -1,0 +1,67 @@
+parameters:
+    ignoreErrors:
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Class_\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Class_.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Constant_\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Constant_.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$classes with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$constants with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$dependencies with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$functions with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$iniEntries with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$releases with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Function_\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Function_.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\IniEntry\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/IniEntry.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Platform\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Platform.php
