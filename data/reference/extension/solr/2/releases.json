@@ -94,5 +94,17 @@
         "rel_date": "2026-04-13",
         "rel_state": "stable",
         "php_min": "7.4.0"
+    },
+    {
+        "rel_version": "2.10.0",
+        "rel_date": "2026-12-01",
+        "rel_state": "stable",
+        "php_min": "7.4.0"
+    },
+    {
+        "rel_version": "2.10.1",
+        "rel_date": "2026-12-02",
+        "rel_state": "stable",
+        "php_min": "7.4.0"
     }
 ]
