@@ -101,10 +101,18 @@ final class ReleaseHandler implements CommandHandlerInterface
 
         $releaseVersion = $finder->findFirst(
             $document,
-            static fn(NodeJson $node): bool
-                => $node instanceof ObjectItemNode
-                && $node->key->value === 'rel_version'
-                && $node->value->value === $relVersion,
+            static function (NodeJson $node) use ($relVersion): bool {
+                if (!$node instanceof ObjectItemNode) {
+                    return false;
+                }
+
+                /** @var StringNode $keyName */
+                $keyName = $node->key;
+                /** @var StringNode $keyValue */
+                $keyValue = $node->value;
+
+                return ($keyName->value === 'rel_version' && $keyValue->value === $relVersion);
+            },
         );
         if ($releaseVersion) {
             throw new RuntimeException(sprintf('Release %s is already defined.', $relVersion));
