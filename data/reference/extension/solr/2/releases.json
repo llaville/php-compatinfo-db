@@ -105,6 +105,12 @@
         "rel_version": "2.10.1",
         "rel_date": "2026-12-02",
         "rel_state": "stable",
-        "php_min": "7.4.0"
+        "php_min": "7.4.0",
+        "dependencies": [
+            {
+                "name": "libcurl",
+                "constraint": ">=7.15.5"
+            }
+        ]
     }
 ]
