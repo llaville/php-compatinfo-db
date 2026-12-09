@@ -36,8 +36,8 @@ class IniEntry
     private ?Extension $extension;
 
     #[OneToMany(
-        mappedBy: "ini",
         targetEntity: IniRelationship::class,
+        mappedBy: "ini",
         cascade: ["persist"],
     )]
     /**

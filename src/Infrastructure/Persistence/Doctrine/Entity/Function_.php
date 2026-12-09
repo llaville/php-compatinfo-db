@@ -53,8 +53,8 @@ class Function_
     private ?Extension $extension;
 
     #[OneToMany(
-        mappedBy: "function",
         targetEntity: FunctionRelationship::class,
+        mappedBy: "function",
         cascade: ["persist"],
     )]
     /**

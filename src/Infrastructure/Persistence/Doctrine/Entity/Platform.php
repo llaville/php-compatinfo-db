@@ -42,8 +42,8 @@ class Platform
     private DateTimeImmutable $createdAt;
 
     #[OneToMany(
-        mappedBy: "platform",
         targetEntity: Relationship::class,
+        mappedBy: "platform",
         cascade: ["persist"],
     )]
     /**

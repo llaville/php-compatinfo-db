@@ -43,8 +43,8 @@ class Class_
     private ?Extension $extension;
 
     #[OneToMany(
-        mappedBy: "class",
         targetEntity: ClassRelationship::class,
+        mappedBy: "class",
         cascade: ["persist"],
     )]
     /**

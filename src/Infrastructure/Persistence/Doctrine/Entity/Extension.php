@@ -44,8 +44,8 @@ class Extension
     private bool $deprecated;
 
     #[OneToMany(
-        mappedBy: "extension",
         targetEntity: Release::class,
+        mappedBy: "extension",
         cascade: ["persist", "remove"],
     )]
     /**
@@ -54,8 +54,8 @@ class Extension
     private Collection $releases;   // @phpstan-ignore doctrine.associationType
 
     #[OneToMany(
-        mappedBy: "extension",
         targetEntity: Dependency::class,
+        mappedBy: "extension",
         cascade: ["persist", "remove"],
     )]
     /**
@@ -64,8 +64,8 @@ class Extension
     private Collection $dependencies;   // @phpstan-ignore doctrine.associationType
 
     #[OneToMany(
-        mappedBy: "extension",
         targetEntity: IniEntry::class,
+        mappedBy: "extension",
         cascade: ["persist", "remove"],
     )]
     /**
@@ -74,8 +74,8 @@ class Extension
     private Collection $iniEntries; // @phpstan-ignore doctrine.associationType
 
     #[OneToMany(
-        mappedBy: "extension",
         targetEntity: Constant_::class,
+        mappedBy: "extension",
         cascade: ["persist", "remove"],
     )]
     /**
@@ -84,8 +84,8 @@ class Extension
     private Collection $constants;  // @phpstan-ignore doctrine.associationType
 
     #[OneToMany(
-        mappedBy: "extension",
         targetEntity: Function_::class,
+        mappedBy: "extension",
         cascade: ["persist", "remove"],
     )]
     /**
@@ -94,8 +94,8 @@ class Extension
     private Collection $functions;  // @phpstan-ignore doctrine.associationType
 
     #[OneToMany(
-        mappedBy: "extension",
         targetEntity: Class_::class,
+        mappedBy: "extension",
         cascade: ["persist", "remove"],
     )]
     /**

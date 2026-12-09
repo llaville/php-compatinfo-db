@@ -40,8 +40,8 @@ class Constant_
     private ?Extension $extension;
 
     #[OneToMany(
-        mappedBy: "constant",
         targetEntity: ConstantRelationship::class,
+        mappedBy: "constant",
         cascade: ["persist"],
     )]
     /**
