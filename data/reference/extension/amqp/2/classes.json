@@ -23,5 +23,10 @@
         "name": "AMQPExchangeException",
         "ext_min": "2.0.0alpha1",
         "php_min": "7.4.0"
+    },
+    {
+        "name": "AMQPConnectionIO",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
     }
 ]

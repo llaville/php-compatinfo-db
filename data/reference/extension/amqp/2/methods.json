@@ -52,5 +52,29 @@
         "name": "disableDefaultCa",
         "ext_min": "2.3.0",
         "php_min": "7.4.0"
+    },
+    {
+        "class_name": "AMQPConnection",
+        "name": "io",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
+    },
+    {
+        "class_name": "AMQPConnectionIO",
+        "name": "getStream",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
+    },
+    {
+        "class_name": "AMQPConnectionIO",
+        "name": "hasBufferedInput",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
+    },
+    {
+        "class_name": "AMQPConnectionIO",
+        "name": "sendHeartbeat",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
     }
 ]
