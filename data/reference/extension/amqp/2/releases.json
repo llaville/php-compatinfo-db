@@ -37,7 +37,7 @@
         "dependencies": [
             {
                 "name": "librabbitmq",
-                "constraint": ">=0.10.0"
+                "constraint": ">=0.8.0"
             }
         ]
     },
@@ -49,7 +49,7 @@
         "dependencies": [
             {
                 "name": "librabbitmq",
-                "constraint": ">=0.10.0"
+                "constraint": ">=0.8.0"
             }
         ]
     },
@@ -61,7 +61,7 @@
         "dependencies": [
             {
                 "name": "librabbitmq",
-                "constraint": ">=0.10.0"
+                "constraint": ">=0.8.0"
             }
         ]
     },
@@ -73,7 +73,7 @@
         "dependencies": [
             {
                 "name": "librabbitmq",
-                "constraint": ">=0.10.0"
+                "constraint": ">=0.8.0"
             }
         ]
     },
@@ -85,7 +85,7 @@
         "dependencies": [
             {
                 "name": "librabbitmq",
-                "constraint": ">=0.10.0"
+                "constraint": ">=0.8.0"
             }
         ]
     }
