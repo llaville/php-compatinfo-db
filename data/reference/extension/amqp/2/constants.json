@@ -38,5 +38,10 @@
         "name": "AMQP_DELIVERY_MODE_PERSISTENT",
         "ext_min": "2.0.0alpha1",
         "php_min": "7.4.0"
+    },
+    {
+        "name": "AMQP_NB_CONSUME",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
     }
 ]
