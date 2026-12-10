@@ -13,5 +13,15 @@
         "name": "amqp.default_ca",
         "ext_min": "2.3.0",
         "php_min": "7.4.0"
+    },
+    {
+        "name": "amqp.verify",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
+    },
+    {
+        "name": "amqp.sasl_method",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
     }
 ]
