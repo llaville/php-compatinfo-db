@@ -34,5 +34,23 @@
         "name": "toAmqpValue",
         "ext_min": "2.1.0",
         "php_min": "7.4.0"
+    },
+    {
+        "class_name": "AMQPConnection",
+        "name": "isDefaultCaEnabled",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
+    },
+    {
+        "class_name": "AMQPConnection",
+        "name": "enableDefaultCa",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
+    },
+    {
+        "class_name": "AMQPConnection",
+        "name": "disableDefaultCa",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
     }
 ]

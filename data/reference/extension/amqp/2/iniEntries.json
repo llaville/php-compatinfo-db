@@ -8,5 +8,10 @@
         "name": "amqp.serialization_depth",
         "ext_min": "2.0.0",
         "php_min": "7.4.0"
+    },
+    {
+        "name": "amqp.default_ca",
+        "ext_min": "2.3.0",
+        "php_min": "7.4.0"
     }
 ]
