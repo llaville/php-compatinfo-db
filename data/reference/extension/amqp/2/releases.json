@@ -88,5 +88,17 @@
                 "constraint": ">=0.8.0"
             }
         ]
+    },
+    {
+        "rel_version": "2.3.0",
+        "rel_date": "2026-12-10",
+        "rel_state": "stable",
+        "php_min": "7.4.0",
+        "dependencies": [
+            {
+                "name": "librabbitmq",
+                "constraint": ">=0.8.0"
+            }
+        ]
     }
 ]
