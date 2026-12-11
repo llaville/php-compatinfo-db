@@ -24,7 +24,7 @@ use function version_compare;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class ImapExtensionTest extends GenericTestCase
+final class ImapExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class ApcuExtensionTest extends GenericTestCase
+final class ApcuExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

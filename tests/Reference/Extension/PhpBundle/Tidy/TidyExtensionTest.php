@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class TidyExtensionTest extends GenericTestCase
+final class TidyExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

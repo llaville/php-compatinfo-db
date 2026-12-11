@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class GeoipExtensionTest extends GenericTestCase
+final class GeoipExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

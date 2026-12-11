@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class StompExtensionTest extends GenericTestCase
+final class StompExtensionTest extends GenericTestCase
 {
 }

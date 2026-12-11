@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class XslExtensionTest extends GenericTestCase
+final class XslExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

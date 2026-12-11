@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class TokenizerExtensionTest extends GenericTestCase
+final class TokenizerExtensionTest extends GenericTestCase
 {
 }

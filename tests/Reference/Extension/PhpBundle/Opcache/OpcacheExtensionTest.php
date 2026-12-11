@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class OpcacheExtensionTest extends GenericTestCase
+final class OpcacheExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

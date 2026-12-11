@@ -27,7 +27,7 @@ use const PHP_VERSION;
  * @since Release 6.4.1
  * @author Laurent Laville
  */
-class FunctionRepositoryTest extends \PHPUnit\Framework\TestCase
+final class FunctionRepositoryTest extends \PHPUnit\Framework\TestCase
 {
     private EntityManagerInterface $entityManager;
     private FunctionRepository $functionRepository;

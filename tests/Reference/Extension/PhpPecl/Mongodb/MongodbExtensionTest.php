@@ -18,6 +18,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @since Release 6.11.0 of PHP_CompatInfo_Db
  * @author Laurent Laville
  */
-class MongodbExtensionTest extends GenericTestCase
+final class MongodbExtensionTest extends GenericTestCase
 {
 }

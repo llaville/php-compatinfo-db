@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class YacExtensionTest extends GenericTestCase
+final class YacExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class HashExtensionTest extends GenericTestCase
+final class HashExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

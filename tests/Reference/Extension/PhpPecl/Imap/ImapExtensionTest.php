@@ -19,7 +19,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class ImapExtensionTest extends GenericTestCase
+final class ImapExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

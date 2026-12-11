@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class PdflibExtensionTest extends GenericTestCase
+final class PdflibExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

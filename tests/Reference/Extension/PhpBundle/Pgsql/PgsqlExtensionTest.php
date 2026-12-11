@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class PgsqlExtensionTest extends GenericTestCase
+final class PgsqlExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

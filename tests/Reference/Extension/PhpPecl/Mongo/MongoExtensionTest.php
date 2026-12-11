@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class MongoExtensionTest extends GenericTestCase
+final class MongoExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

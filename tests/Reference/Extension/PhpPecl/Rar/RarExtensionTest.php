@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class RarExtensionTest extends GenericTestCase
+final class RarExtensionTest extends GenericTestCase
 {
 }

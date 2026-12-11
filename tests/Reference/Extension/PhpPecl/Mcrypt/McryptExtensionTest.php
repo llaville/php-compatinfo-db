@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class McryptExtensionTest extends GenericTestCase
+final class McryptExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

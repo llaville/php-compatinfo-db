@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class BcmathExtensionTest extends GenericTestCase
+final class BcmathExtensionTest extends GenericTestCase
 {
 }

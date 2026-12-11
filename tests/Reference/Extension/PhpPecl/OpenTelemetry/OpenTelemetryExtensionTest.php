@@ -18,6 +18,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @since Release 5.12.0
  * @author Laurent Laville
  */
-class OpenTelemetryExtensionTest extends GenericTestCase
+final class OpenTelemetryExtensionTest extends GenericTestCase
 {
 }

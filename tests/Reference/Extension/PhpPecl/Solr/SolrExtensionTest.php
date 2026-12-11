@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class SolrExtensionTest extends GenericTestCase
+final class SolrExtensionTest extends GenericTestCase
 {
 }

@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class IgbinaryExtensionTest extends GenericTestCase
+final class IgbinaryExtensionTest extends GenericTestCase
 {
 }

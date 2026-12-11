@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class MemcachedExtensionTest extends GenericTestCase
+final class MemcachedExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

@@ -18,7 +18,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @since Release 1.24.0
  * @author Laurent Laville
  */
-class AstExtensionTest extends GenericTestCase
+final class AstExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

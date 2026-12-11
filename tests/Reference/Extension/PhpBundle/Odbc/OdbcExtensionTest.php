@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class OdbcExtensionTest extends GenericTestCase
+final class OdbcExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

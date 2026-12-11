@@ -18,6 +18,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @since Release 5.12.0 of PHP_CompatInfo_Db
  * @author Laurent Laville
  */
-class RandomExtensionTest extends GenericTestCase
+final class RandomExtensionTest extends GenericTestCase
 {
 }

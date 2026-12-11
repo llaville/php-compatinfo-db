@@ -21,7 +21,7 @@ use function array_push;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class UuidExtensionTest extends GenericTestCase
+final class UuidExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

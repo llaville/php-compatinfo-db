@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class ZlibExtensionTest extends GenericTestCase
+final class ZlibExtensionTest extends GenericTestCase
 {
 }

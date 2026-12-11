@@ -24,7 +24,7 @@ use const PHP_VERSION;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class MysqliExtensionTest extends GenericTestCase
+final class MysqliExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

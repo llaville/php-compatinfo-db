@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class OauthExtensionTest extends GenericTestCase
+final class OauthExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

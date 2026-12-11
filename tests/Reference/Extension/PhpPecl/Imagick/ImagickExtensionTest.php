@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class ImagickExtensionTest extends GenericTestCase
+final class ImagickExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

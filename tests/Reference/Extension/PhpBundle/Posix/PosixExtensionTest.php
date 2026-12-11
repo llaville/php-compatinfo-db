@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class PosixExtensionTest extends GenericTestCase
+final class PosixExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

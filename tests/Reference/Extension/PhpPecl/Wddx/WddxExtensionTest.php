@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class WddxExtensionTest extends GenericTestCase
+final class WddxExtensionTest extends GenericTestCase
 {
 }

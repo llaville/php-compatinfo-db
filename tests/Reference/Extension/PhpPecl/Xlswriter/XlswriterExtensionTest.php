@@ -19,6 +19,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class XlswriterExtensionTest extends GenericTestCase
+final class XlswriterExtensionTest extends GenericTestCase
 {
 }

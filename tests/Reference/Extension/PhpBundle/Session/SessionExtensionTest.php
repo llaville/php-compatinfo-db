@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class SessionExtensionTest extends GenericTestCase
+final class SessionExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class Sqlite3ExtensionTest extends GenericTestCase
+final class Sqlite3ExtensionTest extends GenericTestCase
 {
 }

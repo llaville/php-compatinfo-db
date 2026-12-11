@@ -18,6 +18,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @since Release 6.12.0 of PHP_CompatInfo_Db
  * @author Laurent Laville
  */
-class PspellExtensionTest extends GenericTestCase
+final class PspellExtensionTest extends GenericTestCase
 {
 }

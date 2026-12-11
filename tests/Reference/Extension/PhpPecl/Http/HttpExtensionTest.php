@@ -26,7 +26,7 @@ use function version_compare;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class HttpExtensionTest extends GenericTestCase
+final class HttpExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

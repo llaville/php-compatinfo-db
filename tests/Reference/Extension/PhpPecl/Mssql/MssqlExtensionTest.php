@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class MssqlExtensionTest extends GenericTestCase
+final class MssqlExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

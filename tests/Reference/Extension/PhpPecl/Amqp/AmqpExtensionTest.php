@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class AmqpExtensionTest extends GenericTestCase
+final class AmqpExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

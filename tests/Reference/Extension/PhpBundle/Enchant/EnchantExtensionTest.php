@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class EnchantExtensionTest extends GenericTestCase
+final class EnchantExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

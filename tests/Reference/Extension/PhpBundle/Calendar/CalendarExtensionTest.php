@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class CalendarExtensionTest extends GenericTestCase
+final class CalendarExtensionTest extends GenericTestCase
 {
 }

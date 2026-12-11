@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class GmpExtensionTest extends GenericTestCase
+final class GmpExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class Ssh2ExtensionTest extends GenericTestCase
+final class Ssh2ExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

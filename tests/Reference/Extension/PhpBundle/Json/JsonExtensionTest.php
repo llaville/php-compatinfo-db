@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class JsonExtensionTest extends GenericTestCase
+final class JsonExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

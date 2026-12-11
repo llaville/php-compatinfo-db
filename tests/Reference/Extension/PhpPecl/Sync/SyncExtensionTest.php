@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class SyncExtensionTest extends GenericTestCase
+final class SyncExtensionTest extends GenericTestCase
 {
 }

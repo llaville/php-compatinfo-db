@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class OpensslExtensionTest extends GenericTestCase
+final class OpensslExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

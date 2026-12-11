@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class VarnishExtensionTest extends GenericTestCase
+final class VarnishExtensionTest extends GenericTestCase
 {
 }

@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class PthreadsExtensionTest extends GenericTestCase
+final class PthreadsExtensionTest extends GenericTestCase
 {
 }

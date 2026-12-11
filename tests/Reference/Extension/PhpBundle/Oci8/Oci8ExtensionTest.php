@@ -18,6 +18,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @since Release 2.15.0
  * @author Laurent Laville
  */
-class Oci8ExtensionTest extends GenericTestCase
+final class Oci8ExtensionTest extends GenericTestCase
 {
 }

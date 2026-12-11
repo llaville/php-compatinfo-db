@@ -20,7 +20,7 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class PdoExtensionTest extends GenericTestCase
+final class PdoExtensionTest extends GenericTestCase
 {
     /**
      * @inheritDoc

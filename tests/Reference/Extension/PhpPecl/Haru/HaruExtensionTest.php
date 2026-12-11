@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class HaruExtensionTest extends GenericTestCase
+final class HaruExtensionTest extends GenericTestCase
 {
 }

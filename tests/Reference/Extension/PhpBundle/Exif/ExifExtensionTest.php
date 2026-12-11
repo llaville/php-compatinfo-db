@@ -20,6 +20,6 @@ use Bartlett\CompatInfoDb\Tests\Reference\GenericTestCase;
  * @author Laurent Laville
  * @author Remi Collet
  */
-class ExifExtensionTest extends GenericTestCase
+final class ExifExtensionTest extends GenericTestCase
 {
 }
