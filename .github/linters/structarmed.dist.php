@@ -12,6 +12,7 @@ declare(strict_types=1);
 use Boundwize\StructArmed\Architecture;
 use Boundwize\StructArmed\Preset\Preset;
 use Boundwize\StructArmed\Preset\Presets\DddPreset;
+use Boundwize\StructArmed\Preset\Presets\SolidPreset;
 
 /**
  * StructArmed Configuration File for production
@@ -36,10 +37,10 @@ return static function (Architecture $architecture): void {
             Preset::PSR4(),
             Preset::CODEQUALITY(),
             Preset::DDD(),
-            Preset::SOLID(
-                sourcePaths: ['tests'],
-            ),
+            Preset::SOLID(),
         )
+        // @see https://github.com/boundwize/structarmed/issues/760 why we skip the rule on "Infrastructure" layer
+        ->skip([SolidPreset::CLASS_MUST_BE_FINAL => 'src/Infrastructure'])
         // @see https://github.com/boundwize/structarmed/discussions/658 why we skip the rule
         ->skipRule(DddPreset::DOMAIN_NO_BASE_EXCEPTION)
         ->layer('Domain', 'src/Domain/')
