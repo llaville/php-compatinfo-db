@@ -36,6 +36,9 @@ return static function (Architecture $architecture): void {
             Preset::PSR4(),
             Preset::CODEQUALITY(),
             Preset::DDD(),
+            Preset::SOLID(
+                sourcePaths: ['tests'],
+            ),
         )
         // @see https://github.com/boundwize/structarmed/discussions/658 why we skip the rule
         ->skipRule(DddPreset::DOMAIN_NO_BASE_EXCEPTION)
