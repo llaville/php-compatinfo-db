@@ -18,6 +18,6 @@ use Symfony\Component\Console\Input\ArgvInput;
  * @since 3.0.0
  * @author Laurent Laville
  */
-class Input extends ArgvInput
+final class Input extends ArgvInput
 {
 }

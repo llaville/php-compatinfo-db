@@ -29,7 +29,7 @@ use function trim;
  * @since Release 2.0.0RC1
  * @author Laurent Laville
  */
-class InitCommand extends AbstractCommand implements CommandInterface
+final class InitCommand extends AbstractCommand implements CommandInterface
 {
     public const string NAME = 'db:init';
 

@@ -31,7 +31,7 @@ use function count;
  * @since Release 2.0.0RC1
  * @author Laurent Laville
  */
-class DiagnoseCommand extends AbstractCommand implements CommandInterface
+final class DiagnoseCommand extends AbstractCommand implements CommandInterface
 {
     use PrintDiagnose;
 

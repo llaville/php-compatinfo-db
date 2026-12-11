@@ -31,7 +31,7 @@ use function in_array;
  * @since Release 3.0.0
  * @author Laurent Laville
  */
-class FactoryCommandLoader extends SymfonyFactoryCommandLoader
+final class FactoryCommandLoader extends SymfonyFactoryCommandLoader
 {
     /**
      * FactoryCommandLoader constructor.

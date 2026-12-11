@@ -29,7 +29,7 @@ use function array_shift;
  * @since Release 3.18.0
  * @author Laurent Laville
  */
-class CreateCommand extends AbstractCommand implements CommandInterface
+final class CreateCommand extends AbstractCommand implements CommandInterface
 {
     public const string NAME = 'db:create';
 

@@ -27,7 +27,7 @@ use function trim;
  * @since Release 2.0.0RC1
  * @author Laurent Laville
  */
-class ReleaseCommand extends AbstractCommand implements CommandInterface
+final class ReleaseCommand extends AbstractCommand implements CommandInterface
 {
     public const string NAME = 'db:release';
 

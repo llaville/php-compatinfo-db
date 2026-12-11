@@ -33,7 +33,7 @@ use function array_shift;
  * @since Release 6.1.0
  * @author Laurent Laville
  */
-class NewCommand extends AbstractCommand implements CommandInterface
+final class NewCommand extends AbstractCommand implements CommandInterface
 {
     public const string NAME = 'db:new';
 

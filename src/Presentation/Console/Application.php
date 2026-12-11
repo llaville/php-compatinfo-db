@@ -28,7 +28,7 @@ use function sprintf;
  * @since Release 2.0.0RC1
  * @author Laurent Laville
  */
-class Application extends SymfonyApplication implements ApplicationInterface
+final class Application extends SymfonyApplication implements ApplicationInterface
 {
     protected ?ContainerInterface $container;
 

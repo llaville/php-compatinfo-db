@@ -18,6 +18,6 @@ use Symfony\Component\Console\Output\ConsoleOutput;
  * @since 3.0.0
  * @author Laurent Laville
  */
-class Output extends ConsoleOutput
+final class Output extends ConsoleOutput
 {
 }
