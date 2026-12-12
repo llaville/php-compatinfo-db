@@ -16,6 +16,11 @@ on:
                 required: false
                 default: "--prefer-dist --no-scripts"
                 type: string
+            phpunit-configuration:
+                description: "PHPUnit configuration file"
+                required: false
+                default: "phpunit.xml.dist"
+                type: "string"
 
 permissions:
     contents: read
@@ -109,4 +114,4 @@ jobs:
 
             -   # https://github.com/sebastianbergmann/phpunit
                 name: Unit tests with PHPUnit
-                run: phpunit --group reference --do-not-cache-result --no-progress --do-not-fail-on-phpunit-warning --do-not-fail-on-phpunit-deprecation
+                run: phpunit --group reference --do-not-cache-result --no-progress --do-not-fail-on-phpunit-warning --do-not-fail-on-phpunit-deprecation --configuration .github/linters/${{ inputs.phpunit-configuration }}
