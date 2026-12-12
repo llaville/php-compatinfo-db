@@ -5,3 +5,5 @@ file-extensions:
 exclude:
     - vendor
 warning: false
+cache-adapter:
+    - never
