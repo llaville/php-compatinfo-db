@@ -1,0 +1,7 @@
+[
+    {
+        "name": "error_include_args",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]
