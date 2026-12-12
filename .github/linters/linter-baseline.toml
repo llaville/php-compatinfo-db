@@ -1,0 +1,1357 @@
+variant = "loose"
+
+[[issues]]
+file = "src/Application/Command/Build/BuildHandler.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Build/BuildHandler.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Build/BuildHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 6
+
+[[issues]]
+file = "src/Application/Command/Build/BuildHandler.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Build/BuildHandler.php"
+code = "no-empty-catch-clause"
+message = "Do not use empty `catch` blocks."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Create/CreateHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Create/CreateHandler.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "braced-string-interpolation"
+message = "Unbraced variable in string interpolation."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "halstead"
+message = "Method has a high halstead volume"
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "halstead"
+message = "Method has a high halstead volume and effort"
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "no-boolean-flag-parameter"
+message = "Avoid boolean flag parameters."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 2
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "prefer-arrow-function"
+message = "This closure can be simplified to a more concise arrow function."
+count = 7
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Init/InitHandler.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 2
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillCommand.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "halstead"
+message = "Method has a high halstead volume and effort"
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "identity-comparison"
+message = "Use identity inequality `!==` instead of inequality comparison `!=`."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 5
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "no-empty-loop"
+message = "Loop body is empty."
+count = 2
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "no-sprintf-concat"
+message = "String concatenation with `sprintf` can be simplified."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 2
+
+[[issues]]
+file = "src/Application/Command/Polyfill/PolyfillHandler.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Release/ReleaseHandler.php"
+code = "halstead"
+message = "Method has a high halstead volume and effort"
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Release/ReleaseHandler.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "src/Application/Command/Release/ReleaseHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Application/Command/Release/ReleaseHandler.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 1
+
+[[issues]]
+file = "src/Application/Event/Dispatcher/EventDispatcher.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 2
+
+[[issues]]
+file = "src/Application/Event/Dispatcher/EventDispatcher.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 1
+
+[[issues]]
+file = "src/Application/Event/Subscriber/ProfileEventSubscriber.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "src/Application/Event/Subscriber/ProfileEventSubscriber.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 1
+
+[[issues]]
+file = "src/Application/Event/Subscriber/ProfileEventSubscriber.php"
+code = "readable-literal"
+message = "Numeric literal could use underscore separators for readability."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/AbstractKernel.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/AbstractKernel.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/AbstractKernel.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/AbstractKernel.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/AbstractKernel.php"
+code = "no-error-control-operator"
+message = "Unsafe use of error control operator `@`."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/AbstractKernel.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 2
+
+[[issues]]
+file = "src/Application/Kernel/AbstractKernel.php"
+code = "too-many-methods"
+message = "Class has too many methods."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/MicroKernelTrait.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Application/Kernel/MicroKernelTrait.php"
+code = "no-multi-assignments"
+message = "Avoid multiple assignments in a single statement."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 4
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "no-empty-loop"
+message = "Loop body is empty."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "strict-behavior"
+message = "Call to `array_search` must enforce strict comparison."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/Doctor/DoctorHandler.php"
+code = "use-compound-assignment"
+message = "Use a compound assignment for clarity and performance."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "identity-comparison"
+message = "Use identity inequality `!==` instead of inequality comparison `!=`."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "no-boolean-flag-parameter"
+message = "Avoid boolean flag parameters."
+count = 1
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 3
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/ListRef/ListHandler.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 2
+
+[[issues]]
+file = "src/Application/Query/Show/ShowQuery.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Application/Service/JsonFileHandler.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/ExtensionVersionProviderTrait.php"
+code = "cyclomatic-complexity"
+message = "Trait has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/ExtensionVersionProviderTrait.php"
+code = "kan-defect"
+message = "Trait has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/ExtensionVersionProviderTrait.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 9
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "cyclomatic-complexity"
+message = "Trait has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "halstead"
+message = "Method has a high halstead volume and effort"
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "kan-defect"
+message = "Trait has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "no-assign-in-condition"
+message = "Avoid assignments in conditions."
+count = 10
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 1
+
+[[issues]]
+file = "src/Domain/Factory/LibraryVersionProviderTrait.php"
+code = "readable-literal"
+message = "Numeric literal could use underscore separators for readability."
+count = 3
+
+[[issues]]
+file = "src/Domain/Repository/ClassRepository.php"
+code = "no-boolean-flag-parameter"
+message = "Avoid boolean flag parameters."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Class_.php"
+code = "class-name"
+message = "Class name `Class_` should be in class case."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Class_.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Constant_.php"
+code = "class-name"
+message = "Class name `Constant_` should be in class case."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Constant_.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Extension.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Extension.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 3
+
+[[issues]]
+file = "src/Domain/ValueObject/Extension.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 2
+
+[[issues]]
+file = "src/Domain/ValueObject/Extension.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Extension.php"
+code = "no-multi-assignments"
+message = "Avoid multiple assignments in a single statement."
+count = 3
+
+[[issues]]
+file = "src/Domain/ValueObject/Extension.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Extension.php"
+code = "too-many-properties"
+message = "Class has too many properties."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Function_.php"
+code = "class-name"
+message = "Class name `Function_` should be in class case."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Function_.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Function_.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 3
+
+[[issues]]
+file = "src/Domain/ValueObject/IniEntry.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Domain/ValueObject/Release.php"
+code = "excessive-parameter-list"
+message = "Parameter list is too long."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Framework/Composer/InstalledVersions.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/Framework/Composer/InstalledVersions.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Framework/Composer/InstalledVersions.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 3
+
+[[issues]]
+file = "src/Infrastructure/Framework/Symfony/DependencyInjection/CompatInfoDbExtension.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Entity/Class_.php"
+code = "class-name"
+message = "Class name `Class_` should be in class case."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Entity/Constant_.php"
+code = "class-name"
+message = "Class name `Constant_` should be in class case."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Entity/Extension.php"
+code = "too-many-methods"
+message = "Class has too many methods."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Entity/Extension.php"
+code = "too-many-properties"
+message = "Class has too many properties."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Entity/Function_.php"
+code = "class-name"
+message = "Class name `Function_` should be in class case."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Entity/Function_.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Entity/Function_.php"
+code = "too-many-methods"
+message = "Class has too many methods."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/EntityManagerFactory.php"
+code = "no-boolean-flag-parameter"
+message = "Avoid boolean flag parameters."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/EntityManagerFactory.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/EntityManagerFactory.php"
+code = "readable-literal"
+message = "Numeric literal could use underscore separators for readability."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ClassHydrator.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ClassHydrator.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ConstantHydrator.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ConstantHydrator.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/DeprecationHydratorTrait.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ExtensionHydrator.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ExtensionHydrator.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ExtensionHydrator.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/ExtensionHydrator.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/FunctionHydrator.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/FunctionHydrator.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/FunctionHydrator.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 5
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/FunctionHydrator.php"
+code = "use-compound-assignment"
+message = "Use a compound assignment for clarity and performance."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/IniEntryHydrator.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Hydrator/IniEntryHydrator.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Repository/ClassRepository.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Repository/ConstantRepository.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Repository/ConstantRepository.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Repository/ConstantRepository.php"
+code = "str-contains"
+message = "Consider replacing `strpos` with `!str_contains` for improved readability and intent clarity."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Repository/DistributionRepository.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/Persistence/Doctrine/Repository/FunctionRepository.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/ProjectRequirements.php"
+code = "no-boolean-flag-parameter"
+message = "Avoid boolean flag parameters."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/ProjectRequirements.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Infrastructure/ProjectRequirements.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 2
+
+[[issues]]
+file = "src/Infrastructure/ProjectRequirements.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Application.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Application.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Presentation/Console/Command/AboutCommand.php"
+code = "no-nested-ternary"
+message = "Nested ternary expressions are confusing due to PHP's operator associativity rules."
+count = 3
+
+[[issues]]
+file = "src/Presentation/Console/Command/AboutCommand.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/CreateCommand.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "combine-consecutive-issets"
+message = "Consecutive isset calls can be combined."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "halstead"
+message = "Method has a high halstead volume and effort"
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-assign-in-condition"
+message = "Avoid assignments in conditions."
+count = 4
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-boolean-flag-parameter"
+message = "Avoid boolean flag parameters."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 10
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 2
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-multi-assignments"
+message = "Avoid multiple assignments in a single statement."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/Debug/ContainerDebugCommand.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/DoctorCommand.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/DoctorCommand.php"
+code = "halstead"
+message = "Method has a high halstead volume and effort"
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/DoctorCommand.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/DoctorCommand.php"
+code = "no-assign-in-condition"
+message = "Avoid assignments in conditions."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/DoctorCommand.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 4
+
+[[issues]]
+file = "src/Presentation/Console/Command/DoctorCommand.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 4
+
+[[issues]]
+file = "src/Presentation/Console/Command/DoctorCommand.php"
+code = "no-sprintf-concat"
+message = "String concatenation with `sprintf` can be simplified."
+count = 3
+
+[[issues]]
+file = "src/Presentation/Console/Command/FactoryCommandLoader.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/InitCommand.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/ListCommand.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 2
+
+[[issues]]
+file = "src/Presentation/Console/Command/ListCommand.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/ListCommand.php"
+code = "prefer-arrow-function"
+message = "This closure can be simplified to a more concise arrow function."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/NewCommand.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "halstead"
+message = "Method has a high halstead volume and effort"
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 6
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 5
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 9
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Command/ShowCommand.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 3
+
+[[issues]]
+file = "src/Presentation/Console/Output/PrintDiagnose.php"
+code = "no-assign-in-condition"
+message = "Avoid assignments in conditions."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Output/PrintDiagnose.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 2
+
+[[issues]]
+file = "src/Presentation/Console/Output/PrintDiagnose.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Style.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Presentation/Console/Style.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 1
+
+[[issues]]
+file = "tests/Database/ClassRepositoryTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Database/ConstantRepositoryTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Database/FunctionRepositoryTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Core/CoreExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Core/CoreExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity inequality `!==` instead of inequality comparison `!=`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Core/CoreExtensionTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Hash/HashExtensionTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Intl/IntlExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Intl/IntlExtensionTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Ldap/LdapExtensionTest.php"
+code = "no-empty-comment"
+message = "Empty comments are not allowed."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Libxml/LibxmlExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Odbc/OdbcExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Opcache/OpcacheExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Pcntl/PcntlExtensionTest.php"
+code = "no-empty-comment"
+message = "Empty comments are not allowed."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Snmp/SnmpExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Sockets/SocketsExtensionTest.php"
+code = "halstead"
+message = "Method has a high halstead volume"
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Sockets/SocketsExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Sockets/SocketsExtensionTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Sockets/SocketsExtensionTest.php"
+code = "no-empty-comment"
+message = "Empty comments are not allowed."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Standard/StandardExtensionTest.php"
+code = "halstead"
+message = "Method has a high halstead volume"
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Standard/StandardExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Standard/StandardExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity inequality `!==` instead of inequality comparison `!=`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Standard/StandardExtensionTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpBundle/Standard/StandardExtensionTest.php"
+code = "no-empty-comment"
+message = "Empty comments are not allowed."
+count = 2
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Amqp/AmqpExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Amqp/AmqpExtensionTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Apcu/ApcExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Http/HttpExtensionTest.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Http/HttpExtensionTest.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Http/HttpExtensionTest.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Libevent/LibeventExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Memcache/MemcacheExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/Extension/PhpPecl/Xhprof/XhprofExtensionTest.php"
+code = "identity-comparison"
+message = "Use identity comparison `===` instead of equality comparison `==`."
+count = 1
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "braced-string-interpolation"
+message = "Unbraced variable in string interpolation."
+count = 22
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "cyclomatic-complexity"
+message = "Class has high complexity."
+count = 1
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "identity-comparison"
+message = "Use identity inequality `!==` instead of inequality comparison `!=`."
+count = 3
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "kan-defect"
+message = "Class has a high kan defect score."
+count = 1
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "no-else-clause"
+message = "Avoid `else` clauses."
+count = 5
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "no-else-clause"
+message = "Avoid `elseif` clauses."
+count = 5
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 6
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "no-empty-catch-clause"
+message = "Do not use empty `catch` blocks."
+count = 5
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "no-redundant-parentheses"
+message = "Redundant parentheses around expression."
+count = 4
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "no-shorthand-ternary"
+message = "Use of the shorthand ternary operator."
+count = 5
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "prefer-early-continue"
+message = "Consider using early continue pattern to reduce nesting."
+count = 7
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "strict-behavior"
+message = "Call to `in_array` must enforce strict comparison."
+count = 11
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "too-many-methods"
+message = "Class has too many methods."
+count = 1
+
+[[issues]]
+file = "tests/Reference/GenericTestCase.php"
+code = "too-many-properties"
+message = "Class has too many properties."
+count = 1
