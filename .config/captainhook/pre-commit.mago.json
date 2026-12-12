@@ -1,13 +1,12 @@
 {
     "pre-commit": {
-        "enabled": false,
+        "enabled": true,
         "actions": [
             {
                 "action": [
                     "{$ENV|value-of:XDG_BIN_HOME}mago",
                     "{$ENV|value-of:\\Bartlett\\CaptainHookBinPlugin\\BinPlugin.colors-flag|cache:false}",
                     "lint",
-                    "--baseline lint-baseline.toml",
                     "{$STAGED_FILES|of-type:php|separated-by: }"
                 ],
                 "config": {
@@ -17,7 +16,7 @@
                     "colors": "always",
                     "package-require": [
                         "carthage-software/mago",
-                        "^1.6"
+                        "^1.65"
                     ]
                 }
             }
