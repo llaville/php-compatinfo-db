@@ -16,7 +16,7 @@
                     "config-file": "{$ENV|value-of:XDG_CONFIG_HOME}/structarmed.dist.php",
                     "package-require": [
                         "boundwize/structarmed",
-                        "^0.21"
+                        "^0.23"
                     ]
                 }
             }
