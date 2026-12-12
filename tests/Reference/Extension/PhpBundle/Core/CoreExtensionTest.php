@@ -56,6 +56,9 @@ final class CoreExtensionTest extends GenericTestCase
             // Requires --enable-zend-multibyte
             'zend.detect_unicode',
             'zend.multibyte',
+            // Requires --enable-zend-signal since 8.4.0-alpha1
+            // see commit https://github.com/php/php-src/commit/bf7be07e7dd4cb02fe5fdc171f34183c103ff8e5
+            'zend.signal_check',
             // was introduced by commit https://github.com/php/php-src/commit/716de0cff539f46294ef70fe75d548cd66766370
             // available since PHP 8.0.28, 8.1.17RC1, 8.2.4RC1
             'max_multipart_body_parts',
