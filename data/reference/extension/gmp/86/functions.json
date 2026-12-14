@@ -1,0 +1,7 @@
+[
+    {
+        "name": "gmp_powm_sec",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    }
+]

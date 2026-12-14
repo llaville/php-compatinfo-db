@@ -31,6 +31,11 @@ final class GmpExtensionTest extends GenericTestCase
             'GMP_MPIR_VERSION',
         ];
 
+        self::$optionalfunctions = [
+            // Requires GNU MP 5.0.0 or later,
+            'gmp_powm_sec',
+        ];
+
         self::$ignoredclasses = [
             'GMP',  // empty class in PHP 5.6
         ];
