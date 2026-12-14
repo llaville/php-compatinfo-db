@@ -1,0 +1,18 @@
+[
+    {
+        "class_name": "Locale",
+        "name": "getDisplayKeyword",
+        "static": true,
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "alias": "locale_get_display_keyword"
+    },
+    {
+        "class_name": "Locale",
+        "name": "getDisplayKeywordValue",
+        "static": true,
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "alias": "locale_get_display_keyword_value"
+    }
+]

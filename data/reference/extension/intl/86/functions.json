@@ -1,5 +1,15 @@
 [
     {
+        "name": "locale_get_display_keyword",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "locale_get_display_keyword_value",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
         "name": "grapheme_strrev",
         "ext_min": "8.6.0alpha3",
         "php_min": "8.6.0alpha3"
