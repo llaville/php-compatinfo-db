@@ -1,0 +1,7 @@
+[
+    {
+        "name": "grapheme_strrev",
+        "ext_min": "8.6.0alpha3",
+        "php_min": "8.6.0alpha3"
+    }
+]
