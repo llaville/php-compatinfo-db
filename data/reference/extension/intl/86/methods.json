@@ -53,5 +53,17 @@
         "static": true,
         "ext_min": "8.6.0beta1",
         "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Spoofchecker",
+        "name": "areBidiConfusable",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=74"
+            }
+        ]
     }
 ]

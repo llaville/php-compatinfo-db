@@ -100,5 +100,29 @@
         "name": "PROLEPTIC_GREGORIAN",
         "ext_min": "8.6.0beta1",
         "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Spoofchecker",
+        "name": "LTR",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=74"
+            }
+        ]
+    },
+    {
+        "class_name": "Spoofchecker",
+        "name": "RTL",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=74"
+            }
+        ]
     }
 ]
