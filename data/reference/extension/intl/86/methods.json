@@ -65,5 +65,17 @@
                 "constraint": ">=74"
             }
         ]
+    },
+    {
+        "class_name": "Spoofchecker",
+        "name": "getBidiSkeleton",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=74"
+            }
+        ]
     }
 ]
