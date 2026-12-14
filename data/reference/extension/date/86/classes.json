@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Time\\TimeException",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "name": "Time\\Duration",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    }
+]

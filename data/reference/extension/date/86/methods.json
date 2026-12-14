@@ -1,0 +1,94 @@
+[
+    {
+        "class_name": "Time\\Duration",
+        "name": "fromSeconds",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "fromNanoseconds",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "fromMicroseconds",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "fromMilliseconds",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "fromMinutes",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "fromHours",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "fromIso8601DurationString",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "negate",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "absolute",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "add",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "sub",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "multiplyBy",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "divideBy",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "compare",
+        "static": true,
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
+    }
+]
