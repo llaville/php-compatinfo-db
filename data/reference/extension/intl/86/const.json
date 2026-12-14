@@ -1,0 +1,98 @@
+[
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "COLLAPSE_AUTO",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    },
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "COLLAPSE_NONE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    },
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "COLLAPSE_UNIT",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    },
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "COLLAPSE_ALL",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    },
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "IDENTITY_FALLBACK_SINGLE_VALUE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    },
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "IDENTITY_FALLBACK_APPROXIMATELY_OR_SINGLE_VALUE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    },
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "IDENTITY_FALLBACK_APPROXIMATELY",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    },
+    {
+        "class_name": "IntlNumberRangeFormatter",
+        "name": "IDENTITY_FALLBACK_RANGE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "dependencies": [
+            {
+                "name": "ICU",
+                "constraint": ">=63"
+            }
+        ]
+    }
+]
