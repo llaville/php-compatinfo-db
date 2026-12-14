@@ -32,8 +32,10 @@ final class GmpExtensionTest extends GenericTestCase
         ];
 
         self::$optionalfunctions = [
-            // Requires GNU MP 5.0.0 or later,
+            // Requires GNU MP 5.0.0 or later
             'gmp_powm_sec',
+            // Requires GNU MP 6.3.0 or later
+            'gmp_prevprime',
         ];
 
         self::$ignoredclasses = [
