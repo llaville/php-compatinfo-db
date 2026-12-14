@@ -1,0 +1,14 @@
+[
+    {
+        "class_name": "Openssl\\Psk",
+        "name": "MAX_PSK_LEN",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Psk",
+        "name": "MAX_IDENTITY_LEN",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]
