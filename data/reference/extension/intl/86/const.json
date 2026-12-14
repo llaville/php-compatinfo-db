@@ -94,5 +94,11 @@
                 "constraint": ">=63"
             }
         ]
+    },
+    {
+        "class_name": "IntlDateFormatter",
+        "name": "PROLEPTIC_GREGORIAN",
+        "ext_min": "8.6.0beta1",
+        "php_min": "8.6.0beta1"
     }
 ]
