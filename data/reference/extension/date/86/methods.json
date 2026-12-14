@@ -90,5 +90,11 @@
         "static": true,
         "ext_min": "8.6.0beta1",
         "php_min": "8.6.0beta1"
+    },
+    {
+        "class_name": "Time\\Duration",
+        "name": "__unserialize",
+        "ext_min": "8.6.0RC1",
+        "php_min": "8.6.0RC1"
     }
 ]
