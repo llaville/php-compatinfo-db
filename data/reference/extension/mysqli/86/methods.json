@@ -1,0 +1,9 @@
+[
+    {
+        "class_name": "mysqli",
+        "name": "quote_string",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1",
+        "alias": "mysqli_quote_string"
+    }
+]
