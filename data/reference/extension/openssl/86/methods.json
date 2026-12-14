@@ -1,0 +1,69 @@
+[
+    {
+        "class_name": "Openssl\\Session",
+        "name": "import",
+        "static": true,
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "export",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "isResumable",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "getTimeout",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "getCreatedAt",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "getProtocol",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "getCipher",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "hasTicket",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "getTicketLifetimeHint",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "__serialize",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Openssl\\Session",
+        "name": "__unserialize",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]
