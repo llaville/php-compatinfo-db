@@ -1,0 +1,17 @@
+[
+    {
+        "name": "OPENSSL_RSA_PSS_SALTLEN_DIGEST",
+        "ext_min": "8.6.0alpha3",
+        "php_min": "8.6.0alpha3"
+    },
+    {
+        "name": "OPENSSL_RSA_PSS_SALTLEN_AUTO",
+        "ext_min": "8.6.0alpha3",
+        "php_min": "8.6.0alpha3"
+    },
+    {
+        "name": "OPENSSL_RSA_PSS_SALTLEN_MAX",
+        "ext_min": "8.6.0alpha3",
+        "php_min": "8.6.0alpha3"
+    }
+]

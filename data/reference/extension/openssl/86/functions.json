@@ -1,0 +1,12 @@
+[
+    {
+        "name": "openssl_sign",
+        "ext_min": "8.6.0alpha3",
+        "php_min": "8.6.0alpha3"
+    },
+    {
+        "name": "openssl_verify",
+        "ext_min": "8.6.0alpha3",
+        "php_min": "8.6.0alpha3"
+    }
+]
