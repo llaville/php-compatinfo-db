@@ -1,0 +1,22 @@
+[
+    {
+        "name": "CURLOPT_SEEKFUNCTION",
+        "ext_min": "8.6.0alpha2",
+        "php_min": "8.6.0alpha2"
+    },
+    {
+        "name": "CURL_SEEKFUNC_OK",
+        "ext_min": "8.6.0alpha2",
+        "php_min": "8.6.0alpha2"
+    },
+    {
+        "name": "CURL_SEEKFUNC_FAIL",
+        "ext_min": "8.6.0alpha2",
+        "php_min": "8.6.0alpha2"
+    },
+    {
+        "name": "CURL_SEEKFUNC_CANTSEEK",
+        "ext_min": "8.6.0alpha2",
+        "php_min": "8.6.0alpha2"
+    }
+]
