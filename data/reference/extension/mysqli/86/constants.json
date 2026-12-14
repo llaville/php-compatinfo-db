@@ -1,0 +1,7 @@
+[
+    {
+        "name": "MYSQLI_OPT_COMPRESS",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]
