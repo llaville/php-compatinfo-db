@@ -31,6 +31,7 @@ final class Class_
 
     private string $name;
     private bool $isInterface;
+    private bool $isEnumeration;
     private string $extension;
     /** @var array|Dependency[]  */
     private array $dependencies;
@@ -54,9 +55,11 @@ final class Class_
         int $flags = self::MODIFIER_PUBLIC,
         ?string $polyfill = null,
         ?Deprecated $deprecated = null,
+        bool $isEnumeration = false,
     ) {
         $this->name = $name;
         $this->isInterface = $isInterface;
+        $this->isEnumeration = $isEnumeration;
         $this->extension = $extension;
         $this->extMin = $extMin;
         $this->extMax = $extMax;
@@ -76,6 +79,11 @@ final class Class_
     public function isInterface(): bool
     {
         return $this->isInterface;
+    }
+
+    public function isEnum(): bool
+    {
+        return $this->isEnumeration;
     }
 
     public function getExtensionName(): string

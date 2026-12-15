@@ -39,6 +39,7 @@ final class ClassHydrator implements HydratorInterface
         return [
             'name' => $object->getName(),
             'is_interface' => $object->isInterface(),
+            'is_enumeration' => $object->isEnum(),
             'extension' => $object->getExtension()->getName(),
             'ext_min' => $object->getExtMin(),
             'ext_max' => $object->getExtMax(),
@@ -64,6 +65,7 @@ final class ClassHydrator implements HydratorInterface
 
         $object->setName($data['name']);
         $object->setInterface($data['is_interface']);
+        $object->setEnum($data['is_enumeration']);
         $object->setExtMin($data['ext_min']);
         $object->setExtMax($data['ext_max'] ?? null);
         $object->setPhpMin($data['php_min']);
@@ -108,6 +110,7 @@ final class ClassHydrator implements HydratorInterface
             $entity->getFlags(),
             $entity->getPolyfill(),
             $deprecated,
+            $entity->isEnum(),
         );
     }
 }

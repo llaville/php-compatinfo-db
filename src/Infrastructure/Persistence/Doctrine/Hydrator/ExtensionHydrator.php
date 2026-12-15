@@ -84,9 +84,10 @@ final class ExtensionHydrator implements HydratorInterface
             $object->addFunctions($functions);
         }
 
-        foreach (['classes', 'interfaces'] as $component) {
+        foreach (['classes', 'interfaces', 'enums'] as $component) {
             $data[$component] = array_map(static function ($item) use ($component) {
                 $item['is_interface'] = ('interfaces' === $component);
+                $item['is_enumeration'] = ('enums' === $component);
                 return $item;
             }, $data[$component]);
 

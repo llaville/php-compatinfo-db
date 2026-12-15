@@ -293,6 +293,7 @@ final class InitHandler implements CommandHandlerInterface
             'functions' => [],
             'classes' => [],
             'interfaces' => [],
+            'enums' => [],
             'const' => [],
             'methods' => [],
         ];
@@ -331,7 +332,7 @@ final class InitHandler implements CommandHandlerInterface
                 }
             }
 
-            if (in_array($component, ['iniEntries', 'constants', 'functions', 'classes', 'interfaces', 'const', 'methods'])) {
+            if (in_array($component, ['iniEntries', 'constants', 'functions', 'classes', 'interfaces', 'enums', 'const', 'methods'])) {
                 /** @var ArrayNode $node */
                 $node = $document->value;
                 foreach ($node->items as $itemNode) {

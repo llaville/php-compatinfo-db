@@ -36,6 +36,9 @@ class Class_
     #[Column(name: "interface", type: "boolean")]
     private bool $isInterface;
 
+    #[Column(name: "enum", type: "boolean")]
+    private bool $isEnumeration;
+
     #[Column(name: "flags", type: "integer")]
     private int $flags;
 
@@ -88,6 +91,16 @@ class Class_
     public function setInterface(bool $isInterface): void
     {
         $this->isInterface = $isInterface;
+    }
+
+    public function isEnum(): bool
+    {
+        return $this->isEnumeration;
+    }
+
+    public function setEnum(bool $isEnumeration): void
+    {
+        $this->isEnumeration = $isEnumeration;
     }
 
     public function getFlags(): int
