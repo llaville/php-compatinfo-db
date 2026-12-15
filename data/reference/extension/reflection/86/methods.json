@@ -1,0 +1,8 @@
+[
+    {
+        "class_name": "ReflectionParameter",
+        "name": "getDocComment",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]
