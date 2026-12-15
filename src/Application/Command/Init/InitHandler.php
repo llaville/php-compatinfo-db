@@ -434,6 +434,9 @@ final class InitHandler implements CommandHandlerInterface
                 ['80', '81', '82', '83'],
             ),
             'random' => ['82', '83', '84', '85'],
+            'zip' => [
+                '86', // @link https://github.com/php/php-src/commit/8ae6a8f : use PHP version since 8.6.0alpha2
+            ],
             default => array_merge(
                 self::PHP_RELEASES_7,
                 self::PHP_RELEASES_8,
