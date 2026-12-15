@@ -310,6 +310,9 @@ final class SocketsExtensionTest extends GenericTestCase
             'ETH_P_IPV6',
             'ETH_P_LOOP',
             'ETH_P_ALL',
+
+            // if def(AF_UNSPEC)
+            'AF_UNSPEC',
         ];
         self::$optionalconstants = array_merge(self::$optionalconstants, $tmp);
 
