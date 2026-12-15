@@ -1,0 +1,8 @@
+[
+    {
+        "class_name": "SessionHandler",
+        "name": "validateId",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    }
+]
