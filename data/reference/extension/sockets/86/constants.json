@@ -3,5 +3,10 @@
         "name": "AF_UNSPEC",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "TCP_USER_TIMEOUT",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
     }
 ]

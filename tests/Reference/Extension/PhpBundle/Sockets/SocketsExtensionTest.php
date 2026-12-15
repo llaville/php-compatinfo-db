@@ -313,6 +313,9 @@ final class SocketsExtensionTest extends GenericTestCase
 
             // if def(AF_UNSPEC)
             'AF_UNSPEC',
+
+            // if def(TCP_USER_TIMEOUT)
+            'TCP_USER_TIMEOUT',
         ];
         self::$optionalconstants = array_merge(self::$optionalconstants, $tmp);
 
