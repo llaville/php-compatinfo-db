@@ -4,5 +4,17 @@
         "name": "getDocComment",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "ReflectionProperty",
+        "name": "isReadable",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "ReflectionProperty",
+        "name": "isWritable",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
     }
 ]
