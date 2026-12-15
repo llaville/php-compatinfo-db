@@ -316,6 +316,9 @@ final class SocketsExtensionTest extends GenericTestCase
 
             // if def(TCP_USER_TIMEOUT)
             'TCP_USER_TIMEOUT',
+
+            // if defined(SO_DETACH_REUSEPORT_BPF)
+            'SO_DETACH_REUSEPORT_BPF',
         ];
         self::$optionalconstants = array_merge(self::$optionalconstants, $tmp);
 

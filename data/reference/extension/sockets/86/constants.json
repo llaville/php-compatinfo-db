@@ -8,5 +8,10 @@
         "name": "TCP_USER_TIMEOUT",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "SO_DETACH_REUSEPORT_BPF",
+        "ext_min": "8.6.0beta3",
+        "php_min": "8.6.0beta3"
     }
 ]
