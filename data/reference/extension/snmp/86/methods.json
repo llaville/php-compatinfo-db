@@ -1,0 +1,14 @@
+[
+    {
+        "class_name": "SNMP",
+        "name": "setOidOutputFormat",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "SNMP",
+        "name": "setStringOutputFormat",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    }
+]

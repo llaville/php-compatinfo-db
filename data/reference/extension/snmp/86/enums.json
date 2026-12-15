@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Snmp\\Mib",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "name": "Snmp\\OidOutput",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "name": "Snmp\\Output",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "name": "Snmp\\StringOutput",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    }
+]

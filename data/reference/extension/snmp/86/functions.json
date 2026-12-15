@@ -1,0 +1,17 @@
+[
+    {
+        "name": "snmp_set_mib_option",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "name": "snmp_set_output_option",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "name": "snmp_set_string_output_format",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    }
+]

@@ -1,0 +1,122 @@
+[
+    {
+        "class_name": "Snmp\\Mib",
+        "name": "AllowUnderscores",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Mib",
+        "name": "CommentTerm",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Mib",
+        "name": "Replace",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\OidOutput",
+        "name": "Suffix",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\OidOutput",
+        "name": "Module",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\OidOutput",
+        "name": "Full",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\OidOutput",
+        "name": "Numeric",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\OidOutput",
+        "name": "Ucd",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\OidOutput",
+        "name": "None",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "NumericIndex",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "EnumPrint",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "EscapeQuotes",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "QuickPrint",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "NumericTimeticks",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "HexText",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "DontPrintUnits",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\Output",
+        "name": "ExtendedIndex",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\StringOutput",
+        "name": "Guess",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\StringOutput",
+        "name": "Ascii",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    },
+    {
+        "class_name": "Snmp\\StringOutput",
+        "name": "Hex",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
+    }
+]
