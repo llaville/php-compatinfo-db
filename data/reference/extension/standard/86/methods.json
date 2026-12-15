@@ -1,0 +1,123 @@
+[
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "getAvailableBackends",
+        "static": true,
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "isAvailable",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "supportsEdgeTriggering",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "getHandle",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "getWatchedEvents",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "getTriggeredEvents",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "getData",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "hasTriggered",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "isActive",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "modify",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "modifyEvents",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "modifyData",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Watcher",
+        "name": "remove",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Context",
+        "name": "__construct",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Context",
+        "name": "add",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Context",
+        "name": "wait",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Context",
+        "name": "getBackend",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamPollHandle",
+        "name": "__construct",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamPollHandle",
+        "name": "getStream",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamPollHandle",
+        "name": "isValid",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]

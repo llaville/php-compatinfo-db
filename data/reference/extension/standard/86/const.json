@@ -1,0 +1,152 @@
+[
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "Auto",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "Poll",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "Epoll",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "Kqueue",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "EventPorts",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Backend",
+        "name": "WSAPoll",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Event",
+        "name": "Read",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Event",
+        "name": "Write",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Event",
+        "name": "Error",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Event",
+        "name": "HangUp",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Event",
+        "name": "ReadHangUp",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Event",
+        "name": "OneShot",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\Event",
+        "name": "EdgeTriggered",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_NONE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_SYSTEM",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_NOMEM",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_INVALID",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_EXISTS",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_NOTFOUND",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_TIMEOUT",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_INTERRUPTED",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_PERMISSION",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_TOOBIG",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_AGAIN",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "Io\\Poll\\FailedPollOperationException",
+        "name": "ERROR_NOSUPPORT",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]
