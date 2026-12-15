@@ -10,6 +10,91 @@
         "php_min": "8.6.0alpha1"
     },
     {
+        "name": "EAI_BADFLAGS",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_NONAME",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_AGAIN",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_FAIL",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_NODATA",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_FAMILY",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_SOCKTYPE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_SERVICE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_ADDRFAMILY",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_SYSTEM",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_OVERFLOW",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_INPROGRESS",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_CANCELED",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_NOTCANCELED",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_ALLDONE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_INTR",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "EAI_IDN_ENCODE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
         "name": "SO_DETACH_REUSEPORT_BPF",
         "ext_min": "8.6.0beta3",
         "php_min": "8.6.0beta3"

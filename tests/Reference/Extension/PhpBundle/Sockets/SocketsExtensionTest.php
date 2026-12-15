@@ -319,6 +319,25 @@ final class SocketsExtensionTest extends GenericTestCase
 
             // if defined(SO_DETACH_REUSEPORT_BPF)
             'SO_DETACH_REUSEPORT_BPF',
+
+            // if def
+            'EAI_BADFLAGS',
+            'EAI_NONAME',
+            'EAI_AGAIN',
+            'EAI_FAIL',
+            'EAI_NODATA',
+            'EAI_FAMILY',
+            'EAI_SOCKTYPE',
+            'EAI_SERVICE',
+            'EAI_ADDRFAMILY',
+            'EAI_SYSTEM',
+            'EAI_OVERFLOW',
+            'EAI_INPROGRESS',
+            'EAI_CANCELED',
+            'EAI_NOTCANCELED',
+            'EAI_ALLDONE',
+            'EAI_INTR',
+            'EAI_IDN_ENCODE',
         ];
         self::$optionalconstants = array_merge(self::$optionalconstants, $tmp);
 
