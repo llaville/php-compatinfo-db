@@ -13,5 +13,10 @@
         "name": "snmp_set_string_output_format",
         "ext_min": "8.6.0beta2",
         "php_min": "8.6.0beta2"
+    },
+    {
+        "name": "snmp_init_mib",
+        "ext_min": "8.6.0beta2",
+        "php_min": "8.6.0beta2"
     }
 ]
