@@ -448,7 +448,7 @@ final class InitHandler implements CommandHandlerInterface
             'session', 'shmop', 'simplexml', 'snmp', 'soap', 'sockets', 'spl', 'sqlite3', 'standard', 'sysvmsg', 'sysvsem', 'sysvshm',
             'tidy', 'tokenizer',
             'xml', 'xmlreader', 'xmlwriter', 'xsl',
-            'zlib' => $releases,
+            'zlib', 'zip' => $releases,
             default => [],
         };
     }
