@@ -420,7 +420,7 @@ final class InitHandler implements CommandHandlerInterface
                 self::PHP_RELEASES_7,
                 ['80', '81', '82', '83'],
             ),
-            'random' => ['82', '83', '84', '85'],
+            'random' => ['82', '83', '84', '85', '86'],
             'zip' => [
                 '86', // @link https://github.com/php/php-src/commit/8ae6a8f : use PHP version since 8.6.0alpha2
             ],
