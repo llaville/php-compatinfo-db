@@ -140,7 +140,7 @@
         "name": "stream_copy_to_stream",
         "ext_min": "5.0.0",
         "php_min": "5.0.0",
-        "parameters": "5.0.0, 5.0.0, 5.0.0, 5.1.0"
+        "parameters": "5.0.0, 5.0.0, 5.0.0, 5.1.0, 8.6.0alpha1"
     },
     {
         "name": "stream_filter_register",

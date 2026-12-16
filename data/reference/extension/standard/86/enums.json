@@ -13,5 +13,20 @@
         "name": "SortDirection",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "StreamErrorCode",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "StreamErrorMode",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "StreamErrorStore",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
     }
 ]

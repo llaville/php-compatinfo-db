@@ -68,5 +68,15 @@
         "name": "StreamPollHandle",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "StreamError",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "StreamException",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
     }
 ]

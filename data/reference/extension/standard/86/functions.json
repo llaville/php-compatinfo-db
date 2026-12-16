@@ -1,0 +1,12 @@
+[
+    {
+        "name": "stream_last_errors",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "stream_clear_errors",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]

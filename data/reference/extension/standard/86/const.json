@@ -160,5 +160,515 @@
         "name": "Descending",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "None",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "Generic",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ReadFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "WriteFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "SeekFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "SeekNotSupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "FlushFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "TruncateFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ConnectFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "BindFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ListenFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "NotWritable",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "NotReadable",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "Disabled",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "NotFound",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "PermissionDenied",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "PermissionDenied",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "AlreadyExists",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidPath",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "PathTooLong",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "OpenFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "CreateFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "DupFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "UnlinkFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "RenameFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "MkdirFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "RmdirFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "StatFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "MetaFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ChmodFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ChownFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "CopyFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "TouchFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidMode",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidMeta",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ModeNotSupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "Readonly",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "RecursionDetected",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "NotImplemented",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "NoOpener",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "PersistentNotSupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "WrapperNotFound",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "WrapperDisabled",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ProtocolUnsupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "WrapperRegistrationFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "WrapperUnregistrationFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "WrapperRestorationFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "FilterNotFound",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "FilterFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "CastFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "CastNotSupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "MakeSeekableFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "BufferedDataLost",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "NetworkSendFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "NetworkRecvFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "SslNotSupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ResumptionFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "SocketPathTooLong",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "OobNotSupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ProtocolError",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidUrl",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidResponse",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidHeader",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidParam",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "RedirectLimit",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "AuthFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "ArchivingFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "EncodingFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "DecodingFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "InvalidFormat",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "AllocationFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "TemporaryFileFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "LockFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "LockNotSupported",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "UserspaceNotImplemented",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "UserspaceInvalidReturn",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorCode",
+        "name": "UserspaceCallFailed",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorMode",
+        "name": "Error",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorMode",
+        "name": "Exception",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorMode",
+        "name": "Silent",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorStore",
+        "name": "Auto",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorStore",
+        "name": "None",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorStore",
+        "name": "NonTerminating",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorStore",
+        "name": "Terminating",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "StreamErrorStore",
+        "name": "All",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
     }
 ]

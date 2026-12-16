@@ -73,7 +73,8 @@
     {
         "name": "stream_socket_pair",
         "ext_min": "5.1.0",
-        "php_min": "5.1.0"
+        "php_min": "5.1.0",
+        "parameters": "5.1.0, 5.1.0, 5.1.0, 8.6.0alpha1"
     },
     {
         "name": "stream_wrapper_restore",

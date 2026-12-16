@@ -164,7 +164,8 @@
     {
         "name": "stream_select",
         "ext_min": "4.3.0",
-        "php_min": "4.3.0"
+        "php_min": "4.3.0",
+        "parameters": "4.3.0, 4.3.0, 4.3.0, 4.3.0, 4.3.0, 8.6.0alpha1"
     },
     {
         "name": "stream_set_blocking",
