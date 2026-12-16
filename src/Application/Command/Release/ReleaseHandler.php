@@ -55,6 +55,7 @@ final class ReleaseHandler implements CommandHandlerInterface
         '83' => ExtensionVersionProviderInterface::LATEST_PHP_8_3,
         '84' => ExtensionVersionProviderInterface::LATEST_PHP_8_4,
         '85' => ExtensionVersionProviderInterface::LATEST_PHP_8_5,
+        '86' => ExtensionVersionProviderInterface::LATEST_PHP_8_6,
     ];
     private string $refDir;
 
@@ -74,7 +75,7 @@ final class ReleaseHandler implements CommandHandlerInterface
 
         $major = $maj . $min;
 
-        if ($command->getExtension() == 'core') {
+        if ($command->getExtension() === 'core') {
             $this->latestPhpVersion[$major] = $relVersion;
             $this->addNewRelease($major, $relVersion, $command->getDate(), $command->getState(), $command->getExtension());
             $this->tagPhpMaxVersion();
