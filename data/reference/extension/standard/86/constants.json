@@ -3,5 +3,20 @@
         "name": "ARRAY_FILTER_USE_VALUE",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "STREAM_CRYPTO_STATUS_NONE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "STREAM_CRYPTO_STATUS_WANT_READ",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    },
+    {
+        "name": "STREAM_CRYPTO_STATUS_WANT_WRITE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
     }
 ]
