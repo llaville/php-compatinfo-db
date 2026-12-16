@@ -119,5 +119,11 @@
         "name": "isValid",
         "ext_min": "8.6.0alpha1",
         "php_min": "8.6.0alpha1"
+    },
+    {
+        "class_name": "php_user_filter",
+        "name": "seek",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
     }
 ]
