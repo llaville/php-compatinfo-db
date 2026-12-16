@@ -167,9 +167,7 @@ final class InitHandler implements CommandHandlerInterface
             }
 
             $releases = $this->useCoreReleases($refName);
-            $fileReleases = count($releases) === 0 ? [] : array_map(static function ($release) use ($refDir) {
-                return implode(DIRECTORY_SEPARATOR, [$refDir, 'core', $release, 'releases.json']);
-            }, $releases);
+            $fileReleases = count($releases) === 0 ? [] : array_map(static fn($release) => implode(DIRECTORY_SEPARATOR, [$refDir, 'core', $release, 'releases.json']), $releases);
 
             if (count($fileReleases)) {
                 array_push($files, ...$fileReleases);
@@ -206,9 +204,7 @@ final class InitHandler implements CommandHandlerInterface
             $io->section('Extension(s) referenced');
             $io->text(
                 array_map(
-                    static function ($item) {
-                        return (string) $item;
-                    },
+                    static fn($item) => (string) $item,
                     $distribution->getExtensions(),
                 ),
             );
@@ -217,9 +213,7 @@ final class InitHandler implements CommandHandlerInterface
             foreach ($distribution->getExtensions() as $extension) {
                 $io->text(
                     array_map(
-                        static function ($item) {
-                            return (string) $item;
-                        },
+                        static fn($item) => (string) $item,
                         $extension->getReleases()->toArray(),
                     ),
                 );
@@ -229,9 +223,7 @@ final class InitHandler implements CommandHandlerInterface
             foreach ($distribution->getExtensions() as $extension) {
                 $io->text(
                     array_map(
-                        static function ($item) {
-                            return (string) $item;
-                        },
+                        static fn($item) => (string) $item,
                         $extension->getIniEntries()->toArray(),
                     ),
                 );
@@ -241,9 +233,7 @@ final class InitHandler implements CommandHandlerInterface
             foreach ($distribution->getExtensions() as $extension) {
                 $io->text(
                     array_map(
-                        static function ($item) {
-                            return (string) $item;
-                        },
+                        static fn($item) => (string) $item,
                         $extension->getConstants()->toArray(),
                     ),
                 );
@@ -253,9 +243,7 @@ final class InitHandler implements CommandHandlerInterface
             foreach ($distribution->getExtensions() as $extension) {
                 $io->text(
                     array_map(
-                        static function ($item) {
-                            return (string) $item;
-                        },
+                        static fn($item) => (string) $item,
                         $extension->getFunctions()->toArray(),
                     ),
                 );
@@ -265,9 +253,7 @@ final class InitHandler implements CommandHandlerInterface
             foreach ($distribution->getExtensions() as $extension) {
                 $io->text(
                     array_map(
-                        static function ($item) {
-                            return (string) $item;
-                        },
+                        static fn($item) => (string) $item,
                         $extension->getClasses()->toArray(),
                     ),
                 );
