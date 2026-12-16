@@ -1,0 +1,7 @@
+[
+    {
+        "name": "ARRAY_FILTER_USE_VALUE",
+        "ext_min": "8.6.0alpha1",
+        "php_min": "8.6.0alpha1"
+    }
+]
