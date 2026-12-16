@@ -58,7 +58,7 @@ final class FactoryCommandLoader extends SymfonyFactoryCommandLoader
 
         if ('prod' === $environment || Phar::running()) {
             $blacklist[] = ContainerDebugCommand::class;
-            $blacklist[] = EventDispatcherDebugCommand::class;  // @phpstan-ignore class.notFound
+            $blacklist[] = EventDispatcherDebugCommand::class;
         }
 
         if (Phar::running()) {
