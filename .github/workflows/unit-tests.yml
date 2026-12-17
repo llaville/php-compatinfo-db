@@ -77,7 +77,7 @@ jobs:
             -   # https://github.com/shivammathur/cache-extensions
                 name: Setup cache environment
                 id: extcache
-                uses: shivammathur/cache-extensions@1.15.13
+                uses: shivammathur/cache-extensions@1.15.14
                 with:
                     php-version: ${{ matrix.php }}
                     extensions: ${{ matrix.extensions }}
