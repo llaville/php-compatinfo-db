@@ -73,7 +73,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "6.x-dev"
+            "dev-master": "6.34.x-dev"
         },
         "bamarni-bin": {
             "bin-links": true,
