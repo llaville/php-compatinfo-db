@@ -22,5 +22,33 @@
         "name": "PackedBit",
         "ext_min": "2.2.0",
         "php_min": "8.1.0"
+    },
+    {
+        "class_name": "MongoDB\\Driver\\ClientEncryption",
+        "name": "ALGORITHM_STRING",
+        "ext_min": "2.6.0",
+        "php_min": "8.2.0",
+        "commit": "7daaed8ccf5da447e742632a0a31c6e00a3452de"
+    },
+    {
+        "class_name": "MongoDB\\Driver\\ClientEncryption",
+        "name": "QUERY_TYPE_PREFIX",
+        "ext_min": "2.6.0",
+        "php_min": "8.2.0",
+        "commit": "7daaed8ccf5da447e742632a0a31c6e00a3452de"
+    },
+    {
+        "class_name": "MongoDB\\Driver\\ClientEncryption",
+        "name": "QUERY_TYPE_SUFFIX",
+        "ext_min": "2.6.0",
+        "php_min": "8.2.0",
+        "commit": "7daaed8ccf5da447e742632a0a31c6e00a3452de"
+    },
+    {
+        "class_name": "MongoDB\\Driver\\ClientEncryption",
+        "name": "QUERY_TYPE_SUBSTRING",
+        "ext_min": "2.6.0",
+        "php_min": "8.2.0",
+        "commit": "7daaed8ccf5da447e742632a0a31c6e00a3452de"
     }
 ]

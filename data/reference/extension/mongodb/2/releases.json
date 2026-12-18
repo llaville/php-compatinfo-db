@@ -208,5 +208,17 @@
         "rel_date": "2026-12-02",
         "rel_state": "stable",
         "php_min": "8.1.0"
+    },
+    {
+        "rel_version": "2.5.11",
+        "rel_date": "2026-12-17",
+        "rel_state": "stable",
+        "php_min": "8.1.0"
+    },
+    {
+        "rel_version": "2.6.0",
+        "rel_date": "2026-12-17",
+        "rel_state": "stable",
+        "php_min": "8.2.0"
     }
 ]
