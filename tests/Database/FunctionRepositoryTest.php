@@ -59,4 +59,17 @@ final class FunctionRepositoryTest extends \PHPUnit\Framework\TestCase
         }
         $this->assertSame($expectedVersion, $function->getPhpMin());
     }
+
+    /**
+     * Regression test for issue #153
+     *
+     * @link https://github.com/llaville/php-compatinfo-db/issues/153
+     *       Function parameters was not included by the InitHandler
+     */
+    public function testGetFunctionParametersByName(): void
+    {
+        $function = $this->functionRepository->getFunctionByName('array_keys', null);
+
+        $this->assertNotEmpty($function->getParameters());
+    }
 }

@@ -353,6 +353,12 @@ final class InitHandler implements CommandHandlerInterface
                         $settings['php_max'] = $phpMaxValue->value;
                     }
 
+                    /** @var StringNode|null $parameters */
+                    $parameters = $nodeValue->get('parameters')?->value;
+                    if ($parameters) {
+                        $settings['parameters'] = $parameters->value;
+                    }
+
                     /** @var StringNode|null $polyfillValue */
                     $polyfillValue = $nodeValue->get('polyfill')?->value;
                     if ($polyfillValue) {
