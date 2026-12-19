@@ -53,7 +53,7 @@ final class FunctionRepositoryTest extends \PHPUnit\Framework\TestCase
         $function = $this->functionRepository->getFunctionByName('random_int', null);
 
         if (version_compare(PHP_VERSION, '8.2.0', 'ge')) {
-            $expectedVersion = '8.2.0';
+            $expectedVersion = '8.2.0beta1';
         } else {
             $expectedVersion = '7.0.2';
         }
