@@ -18,6 +18,9 @@
 >
     <coverage/>
     <testsuites>
+        <testsuite name="database">
+            <directory>../../tests/Database</directory>
+        </testsuite>
         <testsuite name="bcmath">
             <directory prefix="Bcmath" suffix="ExtensionTest.php">../../tests/Reference/Extension/PhpBundle</directory>
         </testsuite>
