@@ -14,5 +14,6 @@ DISABLE_LINTERS:
     - PHP_BUILTIN
     - PHP_PSALM
     - PHP_PHPCSFIXER
+    - PHP_PHPSTAN # too much conflicts between PHPStan 2.3.2 (embedded with MegaLint 10.2) and latest version 2.4.0
     - YAML_V8R
 PRINT_ALL_FILES: false
