@@ -33,7 +33,7 @@ class IniEntry
     private string $name;
 
     #[ManyToOne(targetEntity: Extension::class, inversedBy: "iniEntries")]
-    private ?Extension $extension;
+    private ?Extension $extension = null;
 
     #[OneToMany(
         targetEntity: IniRelationship::class,

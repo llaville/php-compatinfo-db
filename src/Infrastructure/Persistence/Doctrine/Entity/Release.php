@@ -38,7 +38,7 @@ class Release
     private string $state;
 
     #[ManyToOne(targetEntity: Extension::class, inversedBy: "releases")]
-    private ?Extension $extension;
+    private ?Extension $extension = null;
 
     public function __toString(): string
     {

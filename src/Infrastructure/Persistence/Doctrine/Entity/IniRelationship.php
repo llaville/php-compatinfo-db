@@ -24,10 +24,10 @@ class IniRelationship
     use PrimaryIdentifierTrait;
 
     #[ManyToOne(targetEntity: IniEntry::class, cascade: ["persist"], inversedBy: "relationships")]
-    private ?IniEntry $ini;
+    private ?IniEntry $ini = null;
 
     #[ManyToOne(targetEntity: Dependency::class, cascade: ["persist"])]
-    private ?Dependency $dependency;
+    private ?Dependency $dependency = null;
 
     public function setIni(IniEntry $ini): void
     {

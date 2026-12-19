@@ -29,7 +29,7 @@ class Dependency
     private string $constraintExpression;
 
     #[ManyToOne(targetEntity: Extension::class, inversedBy: "dependencies")]
-    private ?Extension $extension;
+    private ?Extension $extension = null;
 
     public function __toString(): string
     {

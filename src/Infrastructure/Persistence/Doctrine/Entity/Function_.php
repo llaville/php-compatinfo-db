@@ -50,7 +50,7 @@ class Function_
     private int $flags;
 
     #[ManyToOne(targetEntity: Extension::class, inversedBy: "functions")]
-    private ?Extension $extension;
+    private ?Extension $extension = null;
 
     #[OneToMany(
         targetEntity: FunctionRelationship::class,

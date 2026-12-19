@@ -24,10 +24,10 @@ class Relationship
     use PrimaryIdentifierTrait;
 
     #[ManyToOne(targetEntity: Platform::class, cascade: ["persist"], inversedBy: "relationships")]
-    private ?Platform $platform;
+    private ?Platform $platform = null;
 
     #[ManyToOne(targetEntity: Extension::class, cascade: ["persist"])]
-    private ?Extension $extension;
+    private ?Extension $extension = null;
 
     public function setPlatform(Platform $platform): void
     {

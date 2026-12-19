@@ -24,10 +24,10 @@ class FunctionRelationship
     use PrimaryIdentifierTrait;
 
     #[ManyToOne(targetEntity: Function_::class, cascade: ["persist"], inversedBy: "relationships")]
-    private ?Function_ $function;
+    private ?Function_ $function = null;
 
     #[ManyToOne(targetEntity: Dependency::class, cascade: ["persist"])]
-    private ?Dependency $dependency;
+    private ?Dependency $dependency = null;
 
     public function setFunction(Function_ $function): void
     {

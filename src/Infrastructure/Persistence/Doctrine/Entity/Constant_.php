@@ -37,7 +37,7 @@ class Constant_
     private ?string $declaringClass;
 
     #[ManyToOne(targetEntity: Extension::class, inversedBy: "constants")]
-    private ?Extension $extension;
+    private ?Extension $extension = null;
 
     #[OneToMany(
         targetEntity: ConstantRelationship::class,

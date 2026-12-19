@@ -43,7 +43,7 @@ class Class_
     private int $flags;
 
     #[ManyToOne(targetEntity: Extension::class, inversedBy: "classes")]
-    private ?Extension $extension;
+    private ?Extension $extension = null;
 
     #[OneToMany(
         targetEntity: ClassRelationship::class,
