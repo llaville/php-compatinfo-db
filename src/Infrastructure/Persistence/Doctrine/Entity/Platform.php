@@ -49,7 +49,7 @@ class Platform
     /**
      * @var Collection<int, Relationship> $relationships
      */
-    private Collection $relationships;  // @phpstan-ignore doctrine.associationType
+    private Collection $relationships;
 
     public function __construct()
     {

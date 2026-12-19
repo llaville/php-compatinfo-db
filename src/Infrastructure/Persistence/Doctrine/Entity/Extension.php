@@ -51,7 +51,7 @@ class Extension
     /**
      * @var Collection<int, Release> $releases
      */
-    private Collection $releases;   // @phpstan-ignore doctrine.associationType
+    private Collection $releases;
 
     #[OneToMany(
         targetEntity: Dependency::class,
@@ -61,7 +61,7 @@ class Extension
     /**
      * @var Collection<int, Dependency> $dependencies
      */
-    private Collection $dependencies;   // @phpstan-ignore doctrine.associationType
+    private Collection $dependencies;
 
     #[OneToMany(
         targetEntity: IniEntry::class,
@@ -71,7 +71,7 @@ class Extension
     /**
      * @var Collection<int, IniEntry> $iniEntries
      */
-    private Collection $iniEntries; // @phpstan-ignore doctrine.associationType
+    private Collection $iniEntries;
 
     #[OneToMany(
         targetEntity: Constant_::class,
@@ -81,7 +81,7 @@ class Extension
     /**
      * @var Collection<int, Constant_> $constants
      */
-    private Collection $constants;  // @phpstan-ignore doctrine.associationType
+    private Collection $constants;
 
     #[OneToMany(
         targetEntity: Function_::class,
@@ -91,7 +91,7 @@ class Extension
     /**
      * @var Collection<int, Function_> $functions
      */
-    private Collection $functions;  // @phpstan-ignore doctrine.associationType
+    private Collection $functions;
 
     #[OneToMany(
         targetEntity: Class_::class,
@@ -101,7 +101,7 @@ class Extension
     /**
      * @var Collection<int, Class_> $relationships
      */
-    private Collection $classes;    // @phpstan-ignore doctrine.associationType
+    private Collection $classes;
 
     public function __construct()
     {

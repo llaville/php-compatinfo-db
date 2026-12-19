@@ -53,7 +53,7 @@ class Class_
     /**
      * @var Collection<int, ClassRelationship> $relationships
      */
-    private Collection $relationships;  // @phpstan-ignore doctrine.associationType
+    private Collection $relationships;
 
     public function __construct()
     {

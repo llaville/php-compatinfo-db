@@ -43,7 +43,7 @@ class IniEntry
     /**
      * @var Collection<int, IniRelationship> $relationships
      */
-    private Collection $relationships;  // @phpstan-ignore doctrine.associationType
+    private Collection $relationships;
 
     public function __construct()
     {
