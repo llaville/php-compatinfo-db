@@ -220,5 +220,11 @@
         "rel_date": "2026-11-19",
         "rel_state": "stable",
         "php_min": "8.4.28"
+    },
+    {
+        "rel_version": "8.4.29",
+        "rel_date": "2026-12-17",
+        "rel_state": "stable",
+        "php_min": "8.4.29"
     }
 ]
