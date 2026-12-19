@@ -1,0 +1,103 @@
+parameters:
+    ignoreErrors:
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Class_\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Class_.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Constant_\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Constant_.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$classes with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$constants with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$dependencies with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$functions with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$iniEntries with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Extension\:\:\$releases with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Extension.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Function_\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Function_.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\IniEntry\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/IniEntry.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Platform\:\:\$relationships with generic interface Doctrine\\Common\\Collections\\Collection does not specify its types\: TKey, T$#'
+            identifier: missingType.generics
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Platform.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\ClassRelationship\:\:\$class is never read, only written\.$#'
+            identifier: property.onlyWritten
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/ClassRelationship.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\ConstantRelationship\:\:\$constant is never read, only written\.$#'
+            identifier: property.onlyWritten
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/ConstantRelationship.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\FunctionRelationship\:\:\$function is never read, only written\.$#'
+            identifier: property.onlyWritten
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/FunctionRelationship.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\IniRelationship\:\:\$ini is never read, only written\.$#'
+            identifier: property.onlyWritten
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/IniRelationship.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Platform\:\:\$id is never written, only read\.$#'
+            identifier: property.onlyRead
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Platform.php
+
+        -
+            message: '#^Property Bartlett\\CompatInfoDb\\Infrastructure\\Persistence\\Doctrine\\Entity\\Relationship\:\:\$platform is never read, only written\.$#'
+            identifier: property.onlyWritten
+            count: 1
+            path: ../../src/Infrastructure/Persistence/Doctrine/Entity/Relationship.php
