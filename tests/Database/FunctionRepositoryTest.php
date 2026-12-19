@@ -50,13 +50,13 @@ final class FunctionRepositoryTest extends \PHPUnit\Framework\TestCase
 
     public function testGetFunctionByName(): void
     {
-        $constant = $this->functionRepository->getFunctionByName('random_int', null);
+        $function = $this->functionRepository->getFunctionByName('random_int', null);
 
         if (version_compare(PHP_VERSION, '8.2.0', 'ge')) {
             $expectedVersion = '8.2.0';
         } else {
             $expectedVersion = '7.0.2';
         }
-        $this->assertSame($expectedVersion, $constant->getPhpMin());
+        $this->assertSame($expectedVersion, $function->getPhpMin());
     }
 }
