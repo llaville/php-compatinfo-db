@@ -34,5 +34,5 @@ interface ExtensionVersionProviderInterface
     public const string LATEST_PHP_8_3 = '8.3.38';
     public const string LATEST_PHP_8_4 = '8.4.29';
     public const string LATEST_PHP_8_5 = '8.5.14';
-    public const string LATEST_PHP_8_6 = '8.6.0';
+    public const string LATEST_PHP_8_6 = '8.6.1';
 }
