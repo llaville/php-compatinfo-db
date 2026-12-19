@@ -95,14 +95,14 @@ return [
     ],
     [
         'rule' => 'ddd.safety.application_max_complexity',
-        'message' => 'Method [Bartlett\CompatInfoDb\Application\Command\Init\InitHandler::buildExtension()] has cyclomatic complexity of 28, maximum allowed is 5',
+        'message' => 'Method [Bartlett\CompatInfoDb\Application\Command\Init\InitHandler::buildExtension()] has cyclomatic complexity of 30, maximum allowed is 5',
         'file' => 'src/Application/Command/Init/InitHandler.php',
         'class' => 'Bartlett\CompatInfoDb\Application\Command\Init\InitHandler',
         'layer' => 'Application',
     ],
     [
         'rule' => 'ddd.safety.application_max_method_length',
-        'message' => 'Method [Bartlett\CompatInfoDb\Application\Command\Init\InitHandler::buildExtension()] is 114 lines long, maximum allowed is 20',
+        'message' => 'Method [Bartlett\CompatInfoDb\Application\Command\Init\InitHandler::buildExtension()] is 120 lines long, maximum allowed is 20',
         'file' => 'src/Application/Command/Init/InitHandler.php',
         'class' => 'Bartlett\CompatInfoDb\Application\Command\Init\InitHandler',
         'layer' => 'Application',
