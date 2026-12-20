@@ -1,5 +1,5 @@
 {
     "require-dev": {
-        "boundwize/structarmed": "^0.23"
+        "boundwize/structarmed": "^0.24"
     }
 }
