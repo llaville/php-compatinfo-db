@@ -18,5 +18,10 @@
         "name": "redis.session.lock_failure_readonly",
         "ext_min": "6.3.0RC1",
         "php_min": "7.4.0"
+    },
+    {
+        "name": "redis.session.lock_release_cmd",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0"
     }
 ]

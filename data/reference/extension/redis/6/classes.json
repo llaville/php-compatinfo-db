@@ -1,0 +1,7 @@
+[
+    {
+        "name": "RedisBlessScanIterator",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0"
+    }
+]

@@ -1,4 +1,10 @@
 {
     "name": "redis",
-    "type": "pecl"
+    "type": "pie",
+    "stubs": [
+        "redis.stub.php",
+        "redis_array.stub.php",
+        "redis_cluster.stub.php",
+        "redis_sentinel.stub.php"
+    ]
 }

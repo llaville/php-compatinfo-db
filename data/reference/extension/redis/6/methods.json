@@ -874,5 +874,236 @@
         "name": "vlinks",
         "ext_min": "6.3.0RC1",
         "php_min": "7.4.0"
+    },
+    {
+        "class_name": "Redis",
+        "name": "_digest",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "e2dd13ce7b756ffd358939b1f557f4b4b00abf6e"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "_digest",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "e2dd13ce7b756ffd358939b1f557f4b4b00abf6e"
+    },
+    {
+        "class_name": "Redis",
+        "name": "digest",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "e2dd13ce7b756ffd358939b1f557f4b4b00abf6e"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "digest",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "e2dd13ce7b756ffd358939b1f557f4b4b00abf6e"
+    },
+    {
+        "class_name": "Redis",
+        "name": "delex",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "00c62de277e8c93ba6c18bfe9b713478ac49dd75"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "delex",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "00c62de277e8c93ba6c18bfe9b713478ac49dd75"
+    },
+    {
+        "class_name": "Redis",
+        "name": "bless",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "4751fdf8d2a496ab692333ed17deac8b3b6ac43c"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "bless",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "4751fdf8d2a496ab692333ed17deac8b3b6ac43c"
+    },
+    {
+        "class_name": "Redis",
+        "name": "himport",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "55f28493a0223b120efd71ba642cb0115f306bfd"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "himport",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "55f28493a0223b120efd71ba642cb0115f306bfd"
+    },
+    {
+        "class_name": "Redis",
+        "name": "incrEx",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "90fabdf91447440b066fca3099836bdd1945c9e1"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "increx",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "7c186d94a5fbabbee14f79cdcc44398feb80b55f"
+    },
+    {
+        "class_name": "Redis",
+        "name": "lmovem",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "7419002a165dca58e84fb79eab6cef6c9c9a4f1d"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "lmovem",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "7419002a165dca58e84fb79eab6cef6c9c9a4f1d"
+    },
+    {
+        "class_name": "Redis",
+        "name": "blmovem",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "7419002a165dca58e84fb79eab6cef6c9c9a4f1d"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "blmovem",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "7419002a165dca58e84fb79eab6cef6c9c9a4f1d"
+    },
+    {
+        "class_name": "Redis",
+        "name": "msetex",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "86eabb86eb4efad7bd3daf5735b4205ba6e13231"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "msetex",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "41922b6740f605869f3a0832d0cece90bef8fc8e"
+    },
+    {
+        "class_name": "Redis",
+        "name": "sunioncard",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "533de1fe5e9a4ec5dfd2b9da7435d11177d906f4"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "sunioncard",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "533de1fe5e9a4ec5dfd2b9da7435d11177d906f4"
+    },
+    {
+        "class_name": "Redis",
+        "name": "reconnect",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "a72ec1ababf789778a9953b8511c99119d742b75"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "reconnect",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "a72ec1ababf789778a9953b8511c99119d742b75"
+    },
+    {
+        "class_name": "Redis",
+        "name": "sdiffcard",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "e2141f88c5c2634c8532591927f0b68870212430"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "sdiffcard",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "e2141f88c5c2634c8532591927f0b68870212430"
+    },
+    {
+        "class_name": "Redis",
+        "name": "xackdel",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "0191f7bb5f3d78c226ed5f7bb7bc0a615fcbc5b0"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "xackdel",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "0191f7bb5f3d78c226ed5f7bb7bc0a615fcbc5b0"
+    },
+    {
+        "class_name": "Redis",
+        "name": "xdelex",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "635d87d535e15626b8df5493bfa15bd1a7a661d9"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "xdelex",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "635d87d535e15626b8df5493bfa15bd1a7a661d9"
+    },
+    {
+        "class_name": "Redis",
+        "name": "gcra",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "10b77a42d6bea489a7ccca04adbbeb627c14dcbc"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "gcra",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "10b77a42d6bea489a7ccca04adbbeb627c14dcbc"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "wait",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "4de4f727a46c5f4c28f46354c2ec04021a92f8e1"
+    },
+    {
+        "class_name": "Redis",
+        "name": "bitrangeintarray",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "9222d5cc346b4439888c9b084d63551c2852d68c"
+    },
+    {
+        "class_name": "RedisCluster",
+        "name": "bitrangeintarray",
+        "ext_min": "6.4.0",
+        "php_min": "7.4.0",
+        "commit": "9222d5cc346b4439888c9b084d63551c2852d68c"
     }
 ]
