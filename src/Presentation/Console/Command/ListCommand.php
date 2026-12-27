@@ -22,10 +22,12 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Helper\TableSeparator;
 
 use function array_map;
+use function count;
+use function explode;
+use function implode;
 use function phpversion;
 use function sprintf;
 use function strcasecmp;
-use function version_compare;
 
 /**
  * List all references supported.
@@ -114,7 +116,7 @@ final class ListCommand extends AbstractCommand implements CommandInterface
                 $extension->getType(),
                 $extension->getName(),
                 $provided,
-                version_compare($provided, $installed, 'eq') ? $installed : '<comment>' . $installed . '</comment>',
+                $this->versionCompare($provided, $installed),
                 $extension->isDeprecated() ? 'no more supported' : '',
             ];
 
@@ -147,5 +149,28 @@ final class ListCommand extends AbstractCommand implements CommandInterface
         );
 
         return self::SUCCESS;
+    }
+
+    private function versionCompare(string $provided, string $installed): string
+    {
+        $basedVersion = explode('.', $provided);
+        $installedVersion = explode('.', $installed);
+
+        if (count($basedVersion) !== count($installedVersion)) {
+            return '<comment>' . $installed . '</comment>';
+        }
+
+        $hlVersion = [];
+        $check = true;
+
+        foreach ($installedVersion as $index => $part) {
+            if ($part == $basedVersion[$index] && $check) {
+                $hlVersion[] = $part;
+            } else {
+                $check = false;
+                $hlVersion[] = '<comment>' . $part . '</comment>';
+            }
+        }
+        return implode('.', $hlVersion);
     }
 }
