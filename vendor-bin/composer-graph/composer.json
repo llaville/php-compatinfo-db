@@ -1,0 +1,5 @@
+{
+    "require-dev": {
+        "jbzoo/composer-graph": "^8.0"
+    }
+}

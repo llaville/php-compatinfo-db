@@ -15,11 +15,6 @@ use Bartlett\GraphUml\Generator\GraphVizGenerator;
 use Bartlett\UmlWriter\Generator\GeneratorFactory;
 use Bartlett\UmlWriter\Service\ClassDiagramRenderer;
 
-use Clue\GraphComposer\Command\Export;
-
-use Symfony\Component\Console\Input\ArrayInput;
-use Symfony\Component\Console\Output\NullOutput;
-
 require_once dirname(__DIR__) . '/autoload.php';
 
 $umlWriter = dirname(__DIR__) . '/vendor-bin/umlwriter/vendor/autoload.php';
@@ -31,31 +26,6 @@ if (!file_exists($umlWriter) || !class_exists(GeneratorFactory::class)) {
 $script = $_SERVER['argv'][1] ?? null;
 $folder = $_SERVER['argv'][2] ?? sys_get_temp_dir();
 $format = $_SERVER['argv'][3] ?? 'svg';
-
-$graphComposer = dirname(__DIR__) . '/vendor-bin/graph-composer/vendor/autoload.php';
-if ('graph-composer' == $script) {
-    if (!file_exists($graphComposer)) {
-        exit(1);
-    }
-
-    /**
-     * Because my fork of `clue/graph-composer`
-     * still used `jms/composer-deps-analyzer` that don't have any version PHP 8.4+ compatible
-     */
-    error_reporting(E_ALL & ~E_DEPRECATED);
-
-    $export = new Export('export');
-    $target = $folder . '/graph-composer.svg';
-    $input = new ArrayInput([
-        'dir' => dirname(__DIR__),
-        'output' => $target,
-        '--depth' => 2,
-        '--orientation' => 'LR',
-    ]);
-    $status = $export->run($input, new NullOutput());
-    echo "[info] " . ($status != 0 ? 'no' : $target) . ' file generated' . PHP_EOL;
-    exit($status);
-}
 
 $baseDir = __DIR__ . DIRECTORY_SEPARATOR . $script . DIRECTORY_SEPARATOR;
 $available = is_dir($baseDir) && file_exists($baseDir);
