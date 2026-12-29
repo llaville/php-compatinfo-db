@@ -25,5 +25,4 @@ use Boundwize\StructArmed\Architecture;
 
 return Architecture::define()
     ->import(__DIR__ . '/structarmed.dist.php')
-    ->baseline(__DIR__ . '/structarmed-baseline.php')
 ;
