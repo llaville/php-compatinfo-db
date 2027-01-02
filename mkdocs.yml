@@ -25,7 +25,17 @@ theme:
         - navigation.top # Back-To-Top button -- https://squidfunk.github.io/mkdocs-material/setup/setting-up-navigation/#back-to-top-button
 markdown_extensions:
     - pymdownx.highlight # https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#highlight
-    - pymdownx.superfences # https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#superfences
+    - pymdownx.superfences: # https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#superfences
+          custom_fences:
+              - name: mermaid
+                class: mermaid
+                format: !!python/name:pymdownx.superfences.fence_code_format
+    - pymdownx.snippets: # https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#snippets
+          base_path: "docs/"
+extra_javascript:
+    - https://cdn.jsdelivr.net/npm/mermaid@13.0.0/dist/mermaid.min.js
+extra_css:
+    - assets/extra-mermaid.css
 nav:
     - "Home": README.md
     - "Getting-Started": usage/README.md
