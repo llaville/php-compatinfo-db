@@ -1,6 +1,7 @@
 <?php
 
 declare(strict_types=1);
+
 /**
  * This file is part of the PHP_CompatInfoDB package.
  *
@@ -15,6 +16,11 @@ use Bartlett\GraphUml\Generator\GraphVizGenerator;
 use Bartlett\UmlWriter\Generator\GeneratorFactory;
 use Bartlett\UmlWriter\Service\ClassDiagramRenderer;
 
+use JBZoo\ComposerGraph\Collection;
+use JBZoo\ComposerGraph\ComposerGraph;
+
+use function JBZoo\Data\JSON;
+
 require_once dirname(__DIR__) . '/autoload.php';
 
 $umlWriter = dirname(__DIR__) . '/vendor-bin/umlwriter/vendor/autoload.php';
@@ -26,6 +32,38 @@ if (!file_exists($umlWriter) || !class_exists(GeneratorFactory::class)) {
 $script = $_SERVER['argv'][1] ?? null;
 $folder = $_SERVER['argv'][2] ?? sys_get_temp_dir();
 $format = $_SERVER['argv'][3] ?? 'svg';
+
+$graphComposer = dirname(__DIR__) . '/vendor-bin/composer-graph/vendor/autoload.php';
+if ('composer-graph' == $script) {
+    if (!file_exists($graphComposer)) {
+        exit(1);
+    }
+
+    $composerFile = dirname(__DIR__) . '/composer.json';
+    $composerJson = JSON($composerFile);
+    $composerLock = JSON(dirname(__DIR__) . '/composer.lock');
+    $vendorDir = $composerJson->find('config.vendor-dir') ?? 'vendor';
+
+    $target = rtrim($folder, DIRECTORY_SEPARATOR) . DIRECTORY_SEPARATOR . '..' . DIRECTORY_SEPARATOR . $script . '.mmd';
+
+    $composerGraph = new ComposerGraph(
+        new Collection($composerJson, $composerLock, $vendorDir),
+        [
+            'direction'    => 'LR',
+            'php'          => true,
+            'ext'          => true,
+            'dev'          => false,
+            'suggest'      => false,
+            'link-version' => true,
+            'lib-version'  => false,
+            'format'       => 'mermaid',
+        ],
+    );
+
+    file_put_contents($target, $composerGraph->build() . PHP_EOL);
+    echo "[info] " . (empty($target) ? 'no' : $target) . ' file generated' . PHP_EOL;
+    exit();
+}
 
 $baseDir = __DIR__ . DIRECTORY_SEPARATOR . $script . DIRECTORY_SEPARATOR;
 $available = is_dir($baseDir) && file_exists($baseDir);
