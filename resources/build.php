@@ -49,13 +49,21 @@ if ('composer-graph' == $script) {
     $composerGraph = new ComposerGraph(
         new Collection($composerJson, $composerLock, $vendorDir),
         [
+            // -D, --direction=DIRECTION      Direction of graph. Available options: LR,TB,BT,RL [default: "LR"]
             'direction'    => 'LR',
+            // -p, --show-php                 Show PHP-node
             'php'          => true,
+            // -e, --show-ext                 Show all ext-* nodes (PHP modules)
             'ext'          => true,
+            // -d, --show-dev                 Show all dev dependencies
             'dev'          => false,
+            // -s, --show-suggests            Show not installed suggests packages
             'suggest'      => false,
+            // -l, --show-link-versions       Show version requirements in links
             'link-version' => true,
+            // -P, --show-package-versions    Show version of packages
             'lib-version'  => false,
+            // -f, --format=FORMAT            Output format. Available options: html,mermaid [default: "html"]
             'format'       => 'mermaid',
         ],
     );
