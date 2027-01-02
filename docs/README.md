@@ -52,5 +52,5 @@ config:
 Mermaid Graph generated with following command :
 
 ```shell
-vendor/bin/composer-graph build --format mermaid --direction LR -l > docs/assets/composer-graph.mmd
+vendor/bin/composer-graph build --format mermaid --direction LR -l -p -e > docs/assets/composer-graph.mmd
 ```
